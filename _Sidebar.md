@@ -1,2 +1,2 @@
-[Meeting Minutes](Meeting _)
+[Meeting Minutes](Meeting_Minutes)
 *[meeting 1](meeting_1)
