@@ -80,4 +80,5 @@
 * I told her the nes stories were our last priorities
 * news stories are "cute and sexy" - golden quote - just show them, for names, maybe not key words
 * dont choose java just cause ali is using java
+* they have libraries in highlighting with is ruby, she will email me
 * **get jango? do solar? do NLTK(beautiful)? if we use jango and NLTK we maybe not need solar?**
