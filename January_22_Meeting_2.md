@@ -54,3 +54,30 @@
 
 # Start:
 * we need the database, then the NSERC paragraphs and then add in the orcID and reasearcherID
+
+# Eleni:
+* faculty profiles - keywords, paper pub, 
+* maryam works, when we tried maryums it worked better than solar, 
+* we need all the data and then ntegrate it with the forum 
+* spencer plant will work with us
+* initially make it for the forum but srew it, david will give data dump, 
+* use the news stories, david data dump and rene sources, assume they exsist, import, then build user inferface.
+* get business card to explain why (renee didnt mention it but eleni did)
+* when you look up two profs, what is similar, what is different
+* good matching
+* solar does more things than elastice formore niche things
+* extension: key words (jk) natural language processing
+* maybe have a fasite (the filtering)
+* why you found this person and then similarities and differences and then figure out how much software they know
+* leave private stuff to deal with later
+* find a spell checker don't make one
+* we could use solar or elastic search??
+* similaries and differences is for grads
+* renee word always comes first
+* we can have comparision as an extension? (eleni said that comes afterward)
+* ideally we would get a data dump but now we have to scrape
+* if the data dump doesnt work out, then we can look at the science faculty lists
+* I told her the nes stories were our last priorities
+* news stories are "cute and sexy" - golden quote - just show them, for names, maybe not key words
+* dont choose java just cause ali is using java
+* **get jango? do solar? do NLTK(beautiful)? if we use jango and NLTK we maybe not need solar?**
