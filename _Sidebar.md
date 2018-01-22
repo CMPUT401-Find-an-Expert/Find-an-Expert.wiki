@@ -1,3 +1,3 @@
 [Home](Home) <br/>
 [Meeting Minutes](Meeting_Minutes)
-* [meeting 1](meeting_1)
+* [January 17](meeting_1)
