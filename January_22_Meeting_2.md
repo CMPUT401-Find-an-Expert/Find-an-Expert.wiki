@@ -1,1 +1,51 @@
-siuf
+# David
+* the old ui uses backbone JS
+* we will get a token for the API, it wont be open, we will need permissions
+
+# Ali:
+* first we explained find and expert to Ali
+* his algorithm: how many bug fixes is what his algorithm does, keeping track of bugs, find main focus of bug report and then assign it to person. 
+* has his would work for text, but we have to build a scrapper. He uses stack overflow tags for keys words. 
+* he needs: set of key words, set of developers, set of bugs, set of assignments, set of communities (dept), set of github projects
+* developers === researchers
+* bug reports === publications
+* his has a huge time requirement
+* he has implementation for us
+* his will give us 20% accuracy but if we change it then we could get 60%
+* **needs to be private repo and private paper**
+
+# Maryam
+* set of reviewers, set of papers. She wants to find reviewers for papers. ground truth topic needed
+* create a profile for each reviewer ( all the papers they have)
+* she has a repo of the reviewers papers and they can belong to many areas called latent research area
+* papers belong to areas and then you compare query paper to research papers.
+* she says hers are not going to work
+* Maryam will talk to eleni about how hers wont work
+* you need to work with full papers for hers 
+* she is trying to find a team of reviewers, we do not need team
+* maybe we can change hers now?
+
+# Renee
+* spell checker
+* grouping of terms
+* going over document she sent us
+* she says specifically 10 words, why?
+* don't throw any algorithm out
+* separate each data source and search through them
+* editing is not important (YAY!)
+* faculty expert profiles: eleni wanted profiles renee didn't, maybe eleni wanted a middle step.
+* someone would manually type in a name to add them, we do not have to track things
+* she wants us to display laymen and science terms or perhaps to a suggested search (we would need two tables)
+* **ordID and researchID are required for us to use**
+
+# Need:
+* meeting with eleni to talk about discrepancies between renee and her
+* get info from david (he has info extracted from webpages) we need the database from him and NSERC lay 
+  paragraphs
+* Ali algorithm is private, need to talk to eleni
+* figure out a way to generate key words (not just from stack overflow)
+* figure out a way to extract date of paper/info (for Ali algorithm)
+* need to think about: **query -> expansion -> similarities -> get papers**
+
+# Start:
+* we need the database, then the NSERC paragraphs and then add in the orcID and reasearcherID
