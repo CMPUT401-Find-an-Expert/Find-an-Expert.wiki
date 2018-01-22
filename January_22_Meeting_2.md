@@ -24,6 +24,8 @@
 * you need to work with full papers for hers 
 * she is trying to find a team of reviewers, we do not need team
 * maybe we can change hers now?
+* we could use psuedo feedback model
+
 
 # Renee
 * spell checker
@@ -46,6 +48,9 @@
 * figure out a way to generate key words (not just from stack overflow)
 * figure out a way to extract date of paper/info (for Ali algorithm)
 * need to think about: **query -> expansion -> similarities -> get papers**
+* look up TF-IDF and psuedo feedback model. Apparently we need to use those ones (maybe)
+* look up solar(TF-IDF for free), lemur(works with c++?), lucene (works with some languages)
+
 
 # Start:
 * we need the database, then the NSERC paragraphs and then add in the orcID and reasearcherID
