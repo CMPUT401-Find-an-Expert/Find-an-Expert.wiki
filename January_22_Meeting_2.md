@@ -56,17 +56,17 @@
 * we need the database, then the NSERC paragraphs and then add in the orcID and reasearcherID
 
 # Eleni:
-* faculty profiles - keywords, paper pub, 
-* maryam works, when we tried maryums it worked better than solar, 
-* we need all the data and then ntegrate it with the forum 
+* faculty profiles: she meant just the keywords that we scrape
+* maryam works, apparently she did this before but didn't even tell us, when we tried maryam's it worked better than solar, 
+* we need all the data and then integrate it with the forum 
 * spencer plant will work with us
-* initially make it for the forum but srew it, david will give data dump, 
-* use the news stories, david data dump and rene sources, assume they exsist, import, then build user inferface.
-* get business card to explain why (renee didnt mention it but eleni did)
-* when you look up two profs, what is similar, what is different
-* good matching
-* solar does more things than elastice formore niche things
-* extension: key words (jk) natural language processing
+* initially make it for the forum but screw it if it doesn't
+* david will give data dump
+* use the news stories, david data dump and rene sources, assume they exsist, import, then build user inferface
+* get business card to explain why (renee didnt mention it but eleni did, who cares what eleni says)
+* when you look up two profs, we should show what is similar, what is different
+* solar does more things than elastic for more niche things
+* extension: instead of key words use natural language processing
 * maybe have a fasite (the filtering)
 * why you found this person and then similarities and differences and then figure out how much software they know
 * leave private stuff to deal with later
