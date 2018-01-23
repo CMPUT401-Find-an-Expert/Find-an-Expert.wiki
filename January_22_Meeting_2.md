@@ -62,22 +62,22 @@
 * spencer plant will work with us
 * initially make it for the forum but screw it if it doesn't
 * david will give data dump
-* use the news stories, david data dump and rene sources, assume they exsist, import, then build user inferface
+* use the news stories, david data dump and renee sources, assume they exsist, import, then build user inferface
 * get business card to explain why (renee didnt mention it but eleni did, who cares what eleni says)
 * when you look up two profs, we should show what is similar, what is different
-* solar does more things than elastic for more niche things
+* solar does more things than elastic search for more niche things
 * extension: instead of key words use natural language processing
-* maybe have a fasite (the filtering)
-* why you found this person and then similarities and differences and then figure out how much software they know
-* leave private stuff to deal with later
+* maybe have a fasite (the filtering thing where you click things like in kijiji)
+* we need to list why you found this person and then similarities and differences and then figure out how much software they know
+* leave private Ali stuff to deal with later
 * find a spell checker don't make one
 * we could use solar or elastic search??
-* similaries and differences is for grads
-* renee word always comes first
+* similarities and differences of researchers is for grads
+* renee word always comes first, eleni knows nothing
 * we can have comparision as an extension? (eleni said that comes afterward)
 * ideally we would get a data dump but now we have to scrape
 * if the data dump doesnt work out, then we can look at the science faculty lists
-* I told her the nes stories were our last priorities
+* I told her the news stories were our last priorities
 * news stories are "cute and sexy" - golden quote - just show them, for names, maybe not key words
 * dont choose java just cause ali is using java
 * they have libraries in highlighting with is ruby, she will email me
