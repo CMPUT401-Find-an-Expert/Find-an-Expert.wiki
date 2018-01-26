@@ -25,6 +25,7 @@
 * As a user, I want keyword sources to include NSERC lay paragraphs, faculty web pages, department classifications and science news
 * As a user, I want to see why these terms came up or which documents these terms came from
 * As a user, I want to compare the professors that came up in my search
+* As a user, I want facet filtering 
 
 # Admin - nice to have
 * As an admin, I want to be able to edit the keywords that are generated
