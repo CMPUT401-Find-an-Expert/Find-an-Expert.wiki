@@ -8,7 +8,7 @@
 |Search 1.01|  |
 |---|---|
 | Use Case Name | Spell_Check|
-| Description | 1.01 As a user, I want my queries to be spell checked|
+| Description | As a user, I want my queries to be spell checked |
 | Actors | User|
 | Goal | System gives user correct word when user entered a wrong word.|
 | Trigger | User click on the search icon. |
@@ -21,20 +21,174 @@
 
 ---
 
-|Request #2|  |
+|Search 1.02|  |
 |---|---|
-| Use Case Name | SeeOpenRequests |
-| Description | As a rider, I want to see current requests I have open. |
-| Actors | Rider |
-| Goal | Rider sees all current requests they have open.  |
-| Trigger | Rider chooses to see their Requests from their profile |
-| Preconditions | The user has requests open |
-| Post conditions | The rider sees a list of zero to many of their open requests |
-| Basic Flow | <ol><li>System displays list of open requests the user has.</li></ol> |
-| Exceptions | &nbsp;&nbsp;1. If the user has no open requests<br>&nbsp;&nbsp;1.1. System displays message in place of list indicating no open requests |
-| Constraints | Requests are user specific |
-| Extends | |
-| Related | US 01.02.01 |
+| Use Case Name | |
+| Description | As a user, I want multiword phrases handled as a single search, so concepts are grouped|
+| Actors | User |
+| Goal |   |
+| Trigger |  |
+| Preconditions | |
+| Post conditions |  |
+| Basic Flow | <ol><li></li></ol> |
+| Exceptions | &nbsp;&nbsp;<br>&nbsp;&nbsp; |
+| Constraints | |
+| Related ||
+---
 
+|Search 1.03|  |
+|---|---|
+| Use Case Name ||
+| Description |As a user, I want to be able to search faculty names |
+| Actors | User|
+| Goal | |
+| Trigger | |
+| Preconditions |  |
+| Post conditions |  |
+| Basic Flow | <ol><li></li></ol> |
+| Exceptions | &nbsp;&nbsp; |
+| Constraints | |
+| Related ||
+
+---
+|Search 1.04|  |
+|---|---|
+| Use Case Name ||
+| Description |As a user, I want to be able to write simple boolean queries |
+| Actors | User|
+| Goal | |
+| Trigger | |
+| Preconditions |  |
+| Post conditions |  |
+| Basic Flow | <ol><li></li></ol> |
+| Exceptions | &nbsp;&nbsp; |
+| Constraints | |
+| Related ||
+
+---
+|Search 1.05|  |
+|---|---|
+| Use Case Name ||
+| Description | As a user, I want a search to return all relevant faculty members plus their entire keyword set|
+| Actors | User|
+| Goal | |
+| Trigger | |
+| Preconditions |  |
+| Post conditions |  |
+| Basic Flow | <ol><li></li></ol> |
+| Exceptions | &nbsp;&nbsp; |
+| Constraints | |
+| Related ||
+
+---
+|Search 1.06|  |
+|---|---|
+| Use Case Name ||
+| Description |As a user, I want keyword sources to include orcID and researcher ID |
+| Actors | User|
+| Goal | |
+| Trigger | |
+| Preconditions |  |
+| Post conditions |  |
+| Basic Flow | <ol><li></li></ol> |
+| Exceptions | &nbsp;&nbsp; |
+| Constraints | |
+| Related ||
+
+---
+|Search 1.07|  |
+|---|---|
+| Use Case Name ||
+| Description |As a user, I want the keywords to update as new information arrives|
+| Actors | User|
+| Goal | |
+| Trigger | |
+| Preconditions |  |
+| Post conditions |  |
+| Basic Flow | <ol><li></li></ol> |
+| Exceptions | &nbsp;&nbsp; |
+| Constraints | |
+| Related ||
+
+---
+
+|Test 2.01|  |
+|---|---|
+| Use Case Name ||
+| Description |As a tester, I want multiple keyword generations algorithms so I can evaluate them and choose the best.|
+| Actors | Tester|
+| Goal | |
+| Trigger | |
+| Preconditions |  |
+| Post conditions |  |
+| Basic Flow | <ol><li></li></ol> |
+| Exceptions | &nbsp;&nbsp; |
+| Constraints | |
+| Related ||
+
+---
+
+|Test 2.02|  |
+|---|---|
+| Use Case Name ||
+| Description |As a tester, I want to enter a <keyword, approach> pair in batch mode, that returns the set of professors and keywords for that approach.|
+| Actors | Tester|
+| Goal | |
+| Trigger | |
+| Preconditions |  |
+| Post conditions |  |
+| Basic Flow | <ol><li></li></ol> |
+| Exceptions | &nbsp;&nbsp; |
+| Constraints | |
+| Related ||
+
+---
+
+
+|Test 2.03|  |
+|---|---|
+| Use Case Name ||
+| Description |As a tester, I want to save results of batch mode tests to a file.|
+| Actors | Tester|
+| Goal | |
+| Trigger | |
+| Preconditions |  |
+| Post conditions |  |
+| Basic Flow | <ol><li></li></ol> |
+| Exceptions | &nbsp;&nbsp; |
+| Constraints | |
+| Related ||
+---
+
+|Admin 3.01|  |
+|---|---|
+| Use Case Name ||
+| Description |As an admin, I want to go in and change professors information|
+| Actors | Admin|
+| Goal | |
+| Trigger | |
+| Preconditions |  |
+| Post conditions |  |
+| Basic Flow | <ol><li></li></ol> |
+| Exceptions | &nbsp;&nbsp; |
+| Constraints | |
+| Related ||
+
+---
+
+
+|Admin 3.02|  |
+|---|---|
+| Use Case Name ||
+| Description |As an admin, I want to go in and add newly hired professors|
+| Actors | Admin|
+| Goal | |
+| Trigger | |
+| Preconditions |  |
+| Post conditions |  |
+| Basic Flow | <ol><li></li></ol> |
+| Exceptions | &nbsp;&nbsp; |
+| Constraints | |
+| Related ||
 
 ---
