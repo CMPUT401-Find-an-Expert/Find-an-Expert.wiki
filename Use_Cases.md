@@ -2,22 +2,22 @@
 
 [2. Admin](#adin)
 
-## Requests
+## Search
 
 
-|Request #1|  |
+|Search 1.01|  |
 |---|---|
-| Use Case Name | RiderRequest|
-| Description | As a rider, I want to request rides between two locations.|
-| Actors | Rider|
-| Goal | Rider is able to request a ride between two locations and are given visual indication that they have done so.|
-| Trigger | User initiates a ride request. |
-| Preconditions | Rider is logged in. |
-| Post conditions | The user is notified that their request has been made. |
-| Basic Flow | <ol><li>The user inputs a source location.</li><li>The user specifies a destination.</li><li>The user chooses to specify a fare that is different than the estimated fare.</li></ol> |
-| Exceptions | &nbsp;&nbsp; 2.1 The rider specified a destination that is the same as the source location.  Prompt user to enter valid destination and continue from step 2.<br>&nbsp;&nbsp; 2.2 Either source or destination is blank. Prompt user  and return to step 1 if the source is empty or return to step 2 if the destination is empty.  <br>&nbsp;&nbsp; 3.1 The rider does not choose a fare. Prompt user that they have not entered a fare and return to step 3.  |
+| Use Case Name | Spell_Check|
+| Description | 1.01 As a user, I want my queries to be spell checked|
+| Actors | User|
+| Goal | System gives user correct word when user entered a wrong word.|
+| Trigger | User click on the search icon. |
+| Preconditions | User types in a word. |
+| Post conditions | System shows the result of the correct word. |
+| Basic Flow | <ol><li>The user enter a incorrect word.</li><li>The user clicks the search icon.</li><li>System prompt user to the correct words.</li><li>The user click on the suggested word.</li><li>System shows the result of suggested word.</li></ol> |
+| Exceptions | &nbsp;&nbsp; |
 | Constraints | |
-| Related | US 01.01.01, US 01.06.01 |
+| Related ||
 
 ---
 
