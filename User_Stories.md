@@ -1,7 +1,7 @@
 # **1:** Search - need to have
 * **1.01** As a user, I want my queries to be spell checked
 * **1.02** As a user, I want multiword phrases handled as a single search, so concepts are grouped
-* **1.03** As a user, I want to be able to search faculty names
+* **1.03** As a user, I want to be able to search faculty names from the department of biology, chemistry or earth and atmospheric sciences only
 * **1.04** As a user, I want to be able to write simple boolean queries
 * **1.05** As a user, I want a search to return all relevant faculty members plus their entire keyword set
 * **1.06** As a user, I want keyword sources to include orcID and researcher ID
