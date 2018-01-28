@@ -6,3 +6,4 @@
     * [User stories](User_Stories) <br/>
     * [Use cases](Use_Cases) <br/>
     * [UML](UML) <br/>
+    * [UI Navigation](UI Navigation) <br/>
