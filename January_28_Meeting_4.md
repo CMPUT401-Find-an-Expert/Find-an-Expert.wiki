@@ -17,7 +17,7 @@
 * go over our use cases
 * batch definitions?
 
-# what people will have done:
+# what people will have done by wednesday:
 * Garry and Lane will finish UML
 * Dennis will finish story boarding and inputting all user stories into UI
 * Mandy (scrapper and key gen) and Micheal (the rest) will finish use cases
