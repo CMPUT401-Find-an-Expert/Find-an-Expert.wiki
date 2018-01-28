@@ -8,6 +8,10 @@
 * it will receive the URL and the data type
 * should be able to handle invalid URL's
 
+# items:
+* jk no microservices
+
+
 
 # Questions for renee
 * what does interface with the forum mean?
