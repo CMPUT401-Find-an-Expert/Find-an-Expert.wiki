@@ -110,7 +110,7 @@
 | Related ||
 
 ---
-## admin
+## Admin
 |Admin 2.01|  |
 |---|---|
 | Use Case Name ||
