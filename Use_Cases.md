@@ -14,7 +14,7 @@
 | Preconditions | User types an incorrect word |
 | Post conditions | System shows the result of the correct word. |
 | Basic Flow | <ol><li>The user enters an incorrect word. </li><li>The user clicks the search icon. </li><li>System prompt user to the correct words. </li><li>The user clicks on the suggested word. </li><li>System shows the result of suggested word. </li></ol> |
-| Exceptions | &nbsp;4.1 if user did not click on the suggested word 4.1.1 display the result of the word user enters.  5.1 If there is no result matches the corrected keyword. 5.1.1 System displays “ No Results Found” &nbsp; |
+| Exceptions | **4.1.** if user did not click on the suggested word <br/> **4.1.1.** display the result of the word user enters.  <br/>**5.1.** If there is no result matches the corrected keyword. <br/>**5.1.1.** System displays “ No Results Found” &nbsp; |
 | Constraints | |
 | Related ||
 
@@ -30,7 +30,7 @@
 | Preconditions | User know the phase that they want to search|
 | Post conditions | System display the result of the phrase |
 | Basic Flow | <ol><li>The User enter multiple keywords</li><li>The User clicks on the search icon</li><li>System display the result of the phase </li></ol> |
-| Exceptions | &nbsp; 3.1 If there is no result matches the keyword. 3.1.1 System displays “ No Results Found”&nbsp;<br>&nbsp;&nbsp; |
+| Exceptions | **3.1.** If there is no result matches the keyword. <br/> **3.1.1.** System displays “ No Results Found” |
 | Constraints | |
 | Related ||
 ---
@@ -119,8 +119,8 @@
 | Goal | Admin successfully change professors’ information |
 | Trigger | |
 | Preconditions |  |
-| Post conditions |  |
-| Basic Flow | <ol><li></li></ol> |
+| Post conditions | professors information is changed |
+| Basic Flow | <ol><li>Admin chose a particular professor</li></ol> |
 | Exceptions | &nbsp;&nbsp; |
 | Constraints | |
 | Related ||
@@ -133,10 +133,10 @@
 | Use Case Name ||
 | Description |As an admin, I want to go in and add newly hired professors|
 | Actors | Admin|
-| Goal | |
-| Trigger | |
-| Preconditions |  |
-| Post conditions |  |
+| Goal | new professor is added |
+| Trigger | Admin clicks on add icon |
+| Preconditions | Admin knows the name of professor and the URL |
+| Post conditions | professor is added|
 | Basic Flow | <ol><li></li></ol> |
 | Exceptions | &nbsp;&nbsp; |
 | Constraints | |
