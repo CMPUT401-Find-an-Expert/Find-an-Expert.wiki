@@ -17,7 +17,7 @@
 * **3.01** As an admin, I want to go in and change professors information
 * **3.02** As an admin, I want to go in and add newly hired professors
 * **3.03** As an admin, I want the system to interface with the forum, and extract professor information.
-
+---
 ## Search - nice to have
 * As a user, I want suggested scientific terms when I search laymen terms
 * As a user, I want keyword sources to include NSERC lay paragraphs, faculty web pages, department classifications and science news
@@ -29,8 +29,9 @@
 * As an admin, I want to be able to edit the keywords that are generated
 * As an admin, I want to make batch changes  to professors information
 * As an admin, I want to add new data sources.
-
+---
 # Back End User Stories (Describe functionality of different components)
+---
 ## **4:** Scaper
 * **4.01** As a scraper, I only want to process a subset of approved URL's
 * **4.02** As a scraper, I want to recieve a URL and its data source type (OrcID, researchId), so I can extract relevant information.
