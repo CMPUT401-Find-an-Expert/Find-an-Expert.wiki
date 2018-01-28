@@ -1,6 +1,8 @@
 # Update:
 * UI isn't finished
 * glossary and project overview is finished
+* use cases are half finished
+* high level diagram added
 
 # scrapper:
 * it will receive the URL and the data type
