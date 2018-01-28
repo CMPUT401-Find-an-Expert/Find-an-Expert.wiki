@@ -29,7 +29,7 @@
 * As an admin, I want to be able to edit the keywords that are generated
 * As an admin, I want to make batch changes  to professors information
 * As an admin, I want to add new data sources.
-</br></br></br>
+
 # Back End User Stories (Describe functionality of different components)
 ## **4:** Scaper
 * **4.01** As a scraper, I only want to process a subset of approved URL's
