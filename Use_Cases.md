@@ -1,8 +1,6 @@
 [1. Search](#search)
 
-[2. Test](#test)
-
-[3. Admin](#admin)
+[2. Admin](#admin)
 ## Search
 
 
@@ -112,57 +110,8 @@
 | Related ||
 
 ---
-## test
-|Test 2.01|  |
-|---|---|
-| Use Case Name ||
-| Description |As a tester, I want multiple keyword generations algorithms so I can evaluate them and choose the best.|
-| Actors | Tester|
-| Goal |  |
-| Trigger | |
-| Preconditions |  |
-| Post conditions |  |
-| Basic Flow | <ol><li></li></ol> |
-| Exceptions | &nbsp;&nbsp; |
-| Constraints | |
-| Related ||
-
----
-
-
-|Test 2.02|  |
-|---|---|
-| Use Case Name ||
-| Description |As a tester, I want to enter a <keyword, approach> pair in batch mode, that returns the set of professors and keywords for that approach. |
-| Actors | Tester|
-| Goal | System display the result for the keyword and approach pair|
-| Trigger |tester click on search icon |
-| Preconditions | Tester know the keyword and approach |
-| Post conditions | result is displayed |
-| Basic Flow | <ol><li>Tester enters keyword and approach in “<keyword, approach>” format</li><li>Tester click on search</li> <li>system returns the set of professor and the keywords for that approach. </li></ol> |
-| Exceptions | &nbsp;&nbsp; |
-| Constraints | |
-| Related ||
-
----
-
-
-|Test 2.03|  |
-|---|---|
-| Use Case Name ||
-| Description |As a tester, I want to save results of batch mode tests to a file.|
-| Actors | Tester|
-| Goal | Get the result to a file |
-| Trigger |tester search for keyword |
-| Preconditions | |
-| Post conditions | Test get a file contains the result |
-| Basic Flow | <ol><li></li></ol> |
-| Exceptions | &nbsp;&nbsp; |
-| Constraints | |
-| Related ||
----
 ## admin
-|Admin 3.01|  |
+|Admin 2.01|  |
 |---|---|
 | Use Case Name ||
 | Description |As an admin, I want to go in and change professors information|
@@ -179,7 +128,7 @@
 ---
 
 
-|Admin 3.02|  |
+|Admin 2.02|  |
 |---|---|
 | Use Case Name ||
 | Description |As an admin, I want to go in and add newly hired professors|
@@ -194,4 +143,55 @@
 | Related ||
 
 ---
+
+
+|Admin 2.04|  |
+|---|---|
+| Use Case Name ||
+| Description |As an admin, I want multiple keyword generations algorithms so I can evaluate them and choose the best.|
+| Actors | Admin/Tester|
+| Goal |  |
+| Trigger | |
+| Preconditions |  |
+| Post conditions |  |
+| Basic Flow | <ol><li></li></ol> |
+| Exceptions | &nbsp;&nbsp; |
+| Constraints | |
+| Related ||
+
+---
+
+
+|Admin 2.05|  |
+|---|---|
+| Use Case Name ||
+| Description |As an admin, I want to enter a <keyword, approach> pair in batch mode, that returns the set of professors and keywords for that approach. |
+| Actors | Admin/Tester|
+| Goal | System display the result for the keyword and approach pair|
+| Trigger |tester click on search icon |
+| Preconditions | Tester know the keyword and approach |
+| Post conditions | result is displayed |
+| Basic Flow | <ol><li>Tester enters keyword and approach in “<keyword, approach>” format</li><li>Tester click on search</li> <li>system returns the set of professor and the keywords for that approach. </li></ol> |
+| Exceptions | &nbsp;&nbsp; |
+| Constraints | |
+| Related ||
+
+---
+
+
+|Test 2.06|  |
+|---|---|
+| Use Case Name ||
+| Description |As a admin, I want to save results of batch mode tests to a file.|
+| Actors | Admin/Tester|
+| Goal | Get the result to a file |
+| Trigger |tester search for keyword |
+| Preconditions | |
+| Post conditions | Test get a file contains the result |
+| Basic Flow | <ol><li></li></ol> |
+| Exceptions | &nbsp;&nbsp; |
+| Constraints | |
+| Related ||
+---
+
 
