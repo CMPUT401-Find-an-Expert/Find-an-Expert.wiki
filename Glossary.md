@@ -16,6 +16,7 @@
 | batch entry | When a user wants to search multiple keywords through multiple approaches. This is useful for testing and comparing |
 | keyword-building-approach-id | One or more data sources combined with one or more manipulations of that data |
 | scrapp | the data that we return from the scrapper |
+| index | data structure |
 
 | Data Sources|  |
 | --- | --- |
