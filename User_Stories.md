@@ -13,8 +13,26 @@
 * **2.02** As an admin, I want to go in and add newly hired professors
 * **2.03** As an admin, I want the system to interface with the forum, and extract professor information.
 * **2.04** As an admin, I want multiple keyword generations algorithms so I can evaluate them and choose the best.
-* **2.05** As an admin, I want to enter a <keyword, approach> pair in bach mode, that returns the set of professors and keywords for that approach.
+* **2.05** As an admin, I want to enter a <keyword, approach> pair in batch mode, that returns the set of professors and keywords for that approach.
 * **2.06** As an admin, I want to save results of batch mode tests to a file.
+
+# Back End User Stories (Describe functionality of different components)
+
+## **3:** Scraper
+* **3.01** As a scraper, I only want to process a subset of approved URL's
+* **3.02** As a scraper, I want to receive a URL and its data source type (OrcID, researchId), so I can extract relevant information.
+* **3.03** As a scraper, I want webpages of the same data source type to have a similar format.
+
+## **4:** Key Generator
+* **4.01** As a key generator, I want recieve an object that contains title, body, URL, date, location, etc. from a professors work.
+* **4.02** As a key generator, I want to be able to use multiple generating approaches.
+* **4.03** AS a key generator, I want to be able to update which generation approaches in use.
+
+## **5:** Search Engine
+* **5.01** As a search engine, I want to process user queries.
+* **5.02** As a search engine, I want to process batch user queries, where the user specifies which approach type and key word they want.
+* **5.03** As a search engine, I want an index with keywords from the key generator.
+* **5.04** As a search engine, I want to handle query expansion.
 
 ---
 ## Search - nice to have
@@ -30,21 +48,3 @@
 * As an admin, I want to add new data sources.
 
 ---
-# Back End User Stories (Describe functionality of different components)
-
-## **3:** Scaper
-* **3.01** As a scraper, I only want to process a subset of approved URL's
-* **3.02** As a scraper, I want to recieve a URL and its data source type (OrcID, researchId), so I can extract relevant information.
-* **3.03** As a scraper, I want webpages of the same data source type to have a similar format.
-
-## **4:** Key Generator
-* **4.01** As a key generator, I want recieve an object that contains title, body, URL, date, location, etc. from a professors work.
-* **4.02** As a key generator, I want to be able to use multiple generating approaches.
-* **4.03** AS a key generator, I want to be able to update which generation approaches in use.
-
-## **5:** Search Engine
-* **5.01** As a search engine, I want to process user queries.
-* **5.02** As a search engine, I want to process batch user queries, where the user specifies which approach type and key word they want.
-* **5.03** As a search engine, I want an index with keywords from the key generator.
-* **5.04** As a search engine, I want to handle query expansion.
-
