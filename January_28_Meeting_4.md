@@ -1,17 +1,14 @@
 # Update:
 * UI isn't finished
 * glossary and project overview is finished
-* 
-
 
 # scrapper:
 * it will receive the URL and the data type
 * should be able to handle invalid URL's
 
-# items:
+# ideas:
 * jk no microservices
 * key words need to be stored in a database along with which approach type they were found from
-
 
 
 # Questions for renee
@@ -19,6 +16,11 @@
 * go over our use cases
 * batch definitions?
 
+# what people will have done:
+* Garry and lane will finish UML
+* Dennis will finish story boarding and inputting all user stories into UI
+* Mandy and Micheal will finish  use cases
+* Maggie will make some sort of burn down chart, she may need help
 
 
 
