@@ -6,6 +6,7 @@
 
 # scrapper:
 * it will receive the URL and the data type
+* should be able to handle invalid URL's
 
 
 # Questions for renee
