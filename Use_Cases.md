@@ -145,6 +145,22 @@
 ---
 
 
+
+|Admin 2.03|  |
+|---|---|
+| Use Case Name ||
+| Description |As an admin, I want the system to interface with the forum, and extract professor information.|
+| Actors | Admin|
+| Goal |  |
+| Trigger ||
+| Preconditions | |
+| Post conditions |  |
+| Basic Flow | <ol><li></li></ol> |
+| Exceptions | &nbsp;&nbsp; |
+| Constraints | |
+| Related ||
+---
+
 |Admin 2.04|  |
 |---|---|
 | Use Case Name ||
@@ -179,7 +195,7 @@
 ---
 
 
-|Test 2.06|  |
+|Admin 2.06|  |
 |---|---|
 | Use Case Name ||
 | Description |As a admin, I want to save results of batch mode tests to a file.|
