@@ -16,6 +16,7 @@
 # Questions for renee
 * what does interface with the forum mean?
 * go over our use cases
+* batch definitions?
 
 
 
