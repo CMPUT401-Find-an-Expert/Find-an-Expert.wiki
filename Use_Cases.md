@@ -13,7 +13,7 @@
 | Trigger | User click on the search icon. |
 | Preconditions | User types an incorrect word |
 | Post conditions | System shows the result of the correct word. |
-| Basic Flow | <ol><li>The user enters an incorrect word. </li><li>The user clicks the search icon. </li><li>System prompt user to the correct words. </li><li>The user clicks on the suggested word. </li><li>System shows the result of suggested word. </li></ol> |
+| Basic Flow | <ol><li>The user enters an incorrect word. </li><li>The user clicks the search icon. </li><li>System shows the result of the incorrect word and prompt user to the correct words. </li><li>The user clicks on the suggested word. </li><li>System shows the result of suggested word. </li></ol> |
 | Exceptions | **4.1.** if user did not click on the suggested word <br/> **4.1.1.** display the result of the word user enters.  <br/>**5.1.** If there is no result matches the corrected keyword. <br/>**5.1.1.** System displays “ No Results Found” &nbsp; |
 | Constraints | |
 | Related ||
@@ -120,7 +120,7 @@
 | Trigger | |
 | Preconditions |  |
 | Post conditions | professors information is changed |
-| Basic Flow | <ol><li>Admin chose a particular professor</li></ol> |
+| Basic Flow | <ol><li>Admin chose a professor.</li><li>Admin click on the edit icon.</li><li>Admin enter new information about the professor</li><li>Admin click on the save icon</li> <li>new information is saved </li></ol> |
 | Exceptions | &nbsp;&nbsp; |
 | Constraints | |
 | Related ||
@@ -197,7 +197,7 @@
 
 |Admin 2.06|  |
 |---|---|
-| Use Case Name ||
+| Use Case Name |result_saved|
 | Description |As a admin, I want to save results of batch mode tests to a file.|
 | Actors | Admin/Tester|
 | Goal | Get the result to a file |
