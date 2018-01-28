@@ -8,13 +8,13 @@
 * **1.06** As a user, I want keyword sources to include orcID and researcher ID
 * **1.07** as a user, I want the keywords to update as new information arrives
 
-## **3:** Admin - need to have
-* **3.01** As an admin, I want to go in and change professors information
-* **3.02** As an admin, I want to go in and add newly hired professors
-* **3.03** As an admin, I want the system to interface with the forum, and extract professor information.
-* **3.04** As an admin, I want multiple keyword generations algorithms so I can evaluate them and choose the best.
-* **3.05** As an admin, I want to enter a <keyword, approach> pair in bach mode, that returns the set of professors and keywords for that approach.
-* **3.06** As an admin, I want to save results of batch mode tests to a file.
+## **2:** Admin - need to have
+* **2.01** As an admin, I want to go in and change professors information
+* **2.02** As an admin, I want to go in and add newly hired professors
+* **2.03** As an admin, I want the system to interface with the forum, and extract professor information.
+* **2.04** As an admin, I want multiple keyword generations algorithms so I can evaluate them and choose the best.
+* **2.05** As an admin, I want to enter a <keyword, approach> pair in bach mode, that returns the set of professors and keywords for that approach.
+* **2.06** As an admin, I want to save results of batch mode tests to a file.
 
 ---
 ## Search - nice to have
@@ -32,19 +32,19 @@
 ---
 # Back End User Stories (Describe functionality of different components)
 
-## **4:** Scaper
-* **4.01** As a scraper, I only want to process a subset of approved URL's
-* **4.02** As a scraper, I want to recieve a URL and its data source type (OrcID, researchId), so I can extract relevant information.
-* **4.03** As a scraper, I want webpages of the same data source type to have a similar format.
+## **3:** Scaper
+* **3.01** As a scraper, I only want to process a subset of approved URL's
+* **3.02** As a scraper, I want to recieve a URL and its data source type (OrcID, researchId), so I can extract relevant information.
+* **3.03** As a scraper, I want webpages of the same data source type to have a similar format.
 
-## **5:** Key Generator
-* **5.01** As a key generator, I want recieve an object that contains title, body, URL, date, location, etc. from a professors work.
-* **5.02** As a key generator, I want to be able to use multiple generating approaches.
-* **5.03** AS a key generator, I want to be able to update which generation approaches in use.
+## **4:** Key Generator
+* **4.01** As a key generator, I want recieve an object that contains title, body, URL, date, location, etc. from a professors work.
+* **4.02** As a key generator, I want to be able to use multiple generating approaches.
+* **4.03** AS a key generator, I want to be able to update which generation approaches in use.
 
-## **6:** Search Engine
-* **6.01** As a search engine, I want to process user queries.
-* **6.02** As a search engine, I want to process batch user queries, where the user specifies which approach type and key word they want.
-* **6.03** As a search engine, I want an index with keywords from the key generator.
-* **6.04** As a search engine, I want to handle query expansion.
+## **5:** Search Engine
+* **5.01** As a search engine, I want to process user queries.
+* **5.02** As a search engine, I want to process batch user queries, where the user specifies which approach type and key word they want.
+* **5.03** As a search engine, I want an index with keywords from the key generator.
+* **5.04** As a search engine, I want to handle query expansion.
 
