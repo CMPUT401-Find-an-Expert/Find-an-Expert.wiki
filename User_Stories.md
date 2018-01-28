@@ -16,6 +16,20 @@
 * **2.05** As an admin, I want to enter a <keyword, approach> pair in batch mode, that returns the set of professors and keywords for that approach.
 * **2.06** As an admin, I want to save results of batch mode tests to a file.
 
+---
+## Search - nice to have
+* As a user, I want suggested scientific terms when I search laymen terms
+* As a user, I want keyword sources to include NSERC lay paragraphs, faculty web pages, department classifications and science news
+* As a user, I want to see why these terms came up or which documents these terms came from
+* As a user, I want to compare the professors that came up in my search
+* As a user, I want facet filtering 
+
+## Admin - nice to have
+* As an admin, I want to be able to edit the keywords that are generated
+* As an admin, I want to make batch changes  to professors information
+* As an admin, I want to add new data sources.
+
+---
 # Back End User Stories (Describe functionality of different components)
 
 ## **3:** Scraper
@@ -34,17 +48,4 @@
 * **5.03** As a search engine, I want an index with keywords from the key generator.
 * **5.04** As a search engine, I want to handle query expansion.
 
----
-## Search - nice to have
-* As a user, I want suggested scientific terms when I search laymen terms
-* As a user, I want keyword sources to include NSERC lay paragraphs, faculty web pages, department classifications and science news
-* As a user, I want to see why these terms came up or which documents these terms came from
-* As a user, I want to compare the professors that came up in my search
-* As a user, I want facet filtering 
 
-## Admin - nice to have
-* As an admin, I want to be able to edit the keywords that are generated
-* As an admin, I want to make batch changes  to professors information
-* As an admin, I want to add new data sources.
-
----
