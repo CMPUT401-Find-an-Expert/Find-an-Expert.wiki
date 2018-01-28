@@ -17,6 +17,7 @@
 | keyword-building-approach-id | One or more data sources combined with one or more manipulations of that data |
 | scrapp | the data that we return from the scrapper |
 | index | data structure |
+| MVP | minimum viable product |
 
 | Data Sources|  |
 | --- | --- |
