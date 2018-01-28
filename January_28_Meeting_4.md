@@ -1,4 +1,4 @@
-Update:
+# Update:
 * UI isn't finished
 * glossary and project overview is finished
 * 
