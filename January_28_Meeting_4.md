@@ -10,6 +10,7 @@
 
 # items:
 * jk no microservices
+* key words need to be stored in a database along with which approach type they were found from
 
 
 
