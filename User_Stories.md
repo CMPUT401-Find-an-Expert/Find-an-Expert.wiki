@@ -8,15 +8,13 @@
 * **1.06** As a user, I want keyword sources to include orcID and researcher ID
 * **1.07** as a user, I want the keywords to update as new information arrives
 
-## **2:** Tester - need to have
-* **2.01** As a tester, I want multiple keyword generations algorithms so I can evaluate them and choose the best.
-* **2.02** As a tester, I want to enter a <keyword, approach> pair in bach mode, that returns the set of professors and keywords for that approach.
-* **2.03** As a tester, I want to save results of batch mode tests to a file.
-
 ## **3:** Admin - need to have
 * **3.01** As an admin, I want to go in and change professors information
 * **3.02** As an admin, I want to go in and add newly hired professors
 * **3.03** As an admin, I want the system to interface with the forum, and extract professor information.
+* **3.04** As an admin, I want multiple keyword generations algorithms so I can evaluate them and choose the best.
+* **3.05** As an admin, I want to enter a <keyword, approach> pair in bach mode, that returns the set of professors and keywords for that approach.
+* **3.06** As an admin, I want to save results of batch mode tests to a file.
 
 ---
 ## Search - nice to have
