@@ -10,16 +10,15 @@
 * jk no microservices
 * key words need to be stored in a database along with which approach type they were found from
 
-
 # Questions for renee
 * what does interface with the forum mean?
 * go over our use cases
 * batch definitions?
 
 # what people will have done:
-* Garry and lane will finish UML
+* Garry and Lane will finish UML
 * Dennis will finish story boarding and inputting all user stories into UI
-* Mandy and Micheal will finish  use cases
+* Mandy (scrapper and key gen) and Micheal (the rest) will finish use cases
 * Maggie will make some sort of burn down chart, she may need help
 
 
