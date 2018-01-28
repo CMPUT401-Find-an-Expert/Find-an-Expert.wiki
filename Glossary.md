@@ -33,6 +33,6 @@
 | <b>Term</b> | <b>Description</b> |
 | Mirzaei's LDA-based unconstrained expertise finding algorithm | Masters student Maryam Mirzaei has been working on this and she will share it with us |
 | Sajed's keyword-based expertise finding algorithm | Masters student Ali Sajedi has been working on this and he will share it with us |
-| solr | text matching software |
+| solr | Solr is an open source search platform. It includes full-text search, hit highlighting, faceted search, real-time indexing, etc |
 
  
