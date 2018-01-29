@@ -1,1 +1,2 @@
 ![](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/documents/ui_nav_search.png)
+![](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/documents/ui_nav_admin.png)
