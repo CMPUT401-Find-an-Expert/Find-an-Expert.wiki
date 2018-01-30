@@ -13,9 +13,8 @@
 | Trigger | User click on the search icon. |
 | Preconditions | User types an incorrect word |
 | Post conditions | System shows the result of the correct word. |
-| Basic Flow | <ol><li>The user enters an incorrect word. </li><li>The user clicks the search icon. </li><li>System shows the result of the incorrect word and prompt user to the correct words. </li><li>The user clicks on the suggested word. </li><li>System shows the result of suggested word. </li></ol> |
-| Exceptions | **4.1.** if user did not click on the suggested word <br/> **4.1.1.** display the result of the word user enters.  <br/>**5.1.** If there is no result matches the corrected keyword. <br/>**5.1.1.** System displays “ No Results Found” &nbsp; |
-| Constraints | |
+| Basic Flow | <ol><li>The user enters an incorrect word. </li><li>The user starts the serach. </li><li>System shows the result of the incorrect word and prompt user to the correct words. </li><li>The user clicks on the suggested word. </li><li>System shows the result of suggested word. </li></ol> |
+| Exceptions | **5.1.** If there is no result matches the corrected keyword. <br/>**5.1.1.** System displays “ No Results Found” &nbsp; |
 | Related ||
 
 ---
@@ -31,7 +30,6 @@
 | Post conditions | System display the result of the phrase |
 | Basic Flow | <ol><li>The User enter multiple keywords</li><li>The User clicks on the search icon</li><li>System display the result of the phase </li></ol> |
 | Exceptions | **3.1.** If there is no result matches the keyword. <br/> **3.1.1.** System displays “ No Results Found” |
-| Constraints | |
 | Related ||
 ---
 
@@ -45,8 +43,7 @@
 | Preconditions | User knows the faculty member’s name. |
 | Post conditions | System display the result of faculty member. |
 | Basic Flow | <ol><li>The user enters a faculty member’s name</li><li>The user clicks on the search icon</li><li>System display all the faculty members that matches the name</li></ol> |
-| Exceptions | &nbsp;3.1 there is no faculty member matches the name. 3.1.1 System displays “ No Results Found”&nbsp; |
-| Constraints | |
+| Exceptions | 3.1 there is no faculty member matches the name. <br/> 3.1.1 System displays “ No Results Found”&nbsp; |
 | Related ||
 
 ---
@@ -60,8 +57,7 @@
 | Preconditions | User knows what type combination of keywords they want to search |
 | Post conditions | System display the result that satisfy the Boolean query|
 | Basic Flow | <ol><li>The user enters keywords with “and” and “or” </li> <li>The User click on search icon </li> <li>System display the result that satisfy the queries </li></ol> |
-| Exceptions | &nbsp;3.1 If there is no result that satisfy the queries. 3.1.1 System displays “ No Results Found”&nbsp; |
-| Constraints | |
+| Exceptions | 3.1 If there is no result that satisfy the queries. <br/> 3.1.1 System displays “ No Results Found”&nbsp; |
 | Related ||
 
 ---
@@ -75,37 +71,35 @@
 | Preconditions | User knows what keyword they want to search |
 | Post conditions | System display the result that matches the keyword |
 | Basic Flow | <ol><li>The user enters a keyword</li><li>The user clicks on the search icon</li> <li>System display the result</li></ol> |
-| Exceptions | &nbsp;3.1 If there is no result that matches the keyword 3.1.1 System displays “ No Results Found” &nbsp; |
-| Constraints | |
+| Exceptions | 3.1 If there is no result that matches the keyword <br/>3.1.1 System displays “ No Results Found” &nbsp; |
 | Related ||
 
 ---
 |Search 1.06|  |
 |---|---|
-| Use Case Name ||
+| Use Case Name |source_id|
 | Description |As a user, I want keyword sources to include orcID and researcher ID |
 | Actors | User|
-| Goal | |
-| Trigger | |
-| Preconditions |  |
-| Post conditions |  |
-| Basic Flow | <ol><li></li></ol> |
-| Exceptions | &nbsp;&nbsp; |
-| Constraints | |
+| Goal |User sees the orcID and researcher ID |
+| Trigger |user hover the cursor over the keyword. |
+| Preconditions | There is keyword set for professor |
+| Post conditions | orcID and researcherID is displayed |
+| Basic Flow | <ol><li>User searches for professors</li><li>system display the results with keywords</li> <li>user  hover the cursor over the keyword</li><li>System display the orcID and researcherID</li></ol> |
+| Exceptions | 4.1 if professor does not have orcID and researcherID.<br/> 4.1.1 System display “no orcID and ResearcherID”.|
 | Related ||
 
 ---
 |Search 1.07|  |
 |---|---|
-| Use Case Name ||
+| Use Case Name |update_keyword|
 | Description |As a user, I want the keywords to update as new information arrives|
 | Actors | User|
-| Goal | |
-| Trigger | |
-| Preconditions |  |
-| Post conditions |  |
+| Goal |keyword is updated when there is new information |
+| Trigger |  |
+| Preconditions | there is new information to use for updating keyword  |
+| Post conditions | keywords is updated   |
 | Basic Flow | <ol><li></li></ol> |
-| Exceptions | &nbsp;&nbsp; |
+| Exceptions | |
 | Constraints | |
 | Related ||
 
@@ -113,16 +107,16 @@
 ## Admin
 |Admin 2.01|  |
 |---|---|
-| Use Case Name ||
+| Use Case Name |edit_info|
 | Description |As an admin, I want to go in and change professors information|
 | Actors | Admin|
-| Goal | Admin successfully change professors’ information |
-| Trigger | |
-| Preconditions |  |
+| Goal |  Professor’s  information is changed |
+| Trigger | Admin clicks on the professor’s name that they want to edit. |
+| Preconditions | there is new information for professor |
 | Post conditions | professors information is changed |
-| Basic Flow | <ol><li>Admin chose a professor.</li><li>Admin click on the edit icon.</li><li>Admin enter new information about the professor</li><li>Admin click on the save icon</li> <li>new information is saved </li></ol> |
-| Exceptions | &nbsp;&nbsp; |
-| Constraints | |
+| Basic Flow | <ol><li>Admin logs into the admin page</li><li>System display default admin page </li> <li>Admin clicks on professors page</li><li>System display professor page</li> <li>Admin chose a professor.</li><li>Admin enter new information about the professor</li><li>Admin click on the save icon</li> <li>New information is saved </li></ol> |
+| Exceptions |1.1 login information is wrong. <br/>1.1.1 System prompts user “ login information is incorrect , please try again”.  |
+| Constraints | there must be at least one professor |
 | Related ||
 
 ---
@@ -130,31 +124,29 @@
 
 |Admin 2.02|  |
 |---|---|
-| Use Case Name ||
+| Use Case Name |add_prof|
 | Description |As an admin, I want to go in and add newly hired professors|
 | Actors | Admin|
-| Goal | new professor is added |
-| Trigger | Admin clicks on add icon |
-| Preconditions | Admin knows the name of professor and the URL |
+| Goal | new professor is added to the system |
+| Trigger | Admin clicks on add button |
+| Preconditions | Admin knows information about the professor |
 | Post conditions | professor is added|
-| Basic Flow | <ol><li></li></ol> |
-| Exceptions | &nbsp;&nbsp; |
+| Basic Flow | <ol><li>Admin logs into the admin page</li><li>System display default admin page </li> <li>Admin clicks on professors page</li><li>System display professor page</li> <li>Admin clicks on add professor</li><li>System display add professor page</li><li>Admin enters the information and save</li><li>System shows the new professor  in the professor page</li></ol> |
+| Exceptions |1.1 login information is wrong. <br/>1.1.1 System prompts user “ login information is incorrect , please try again”.   |
 | Constraints | |
 | Related ||
 
 ---
 
-
-
 |Admin 2.03|  |
 |---|---|
-| Use Case Name ||
+| Use Case Name |forum_interface|
 | Description |As an admin, I want the system to interface with the forum, and extract professor information.|
 | Actors | Admin|
-| Goal |  |
+| Goal | professor information is extracted from the forum |
 | Trigger ||
 | Preconditions | |
-| Post conditions |  |
+| Post conditions | system interface with the forum and information is extracted |
 | Basic Flow | <ol><li></li></ol> |
 | Exceptions | &nbsp;&nbsp; |
 | Constraints | |
@@ -163,15 +155,15 @@
 
 |Admin 2.04|  |
 |---|---|
-| Use Case Name ||
+| Use Case Name |keyword_algo|
 | Description |As an admin, I want multiple keyword generations algorithms so I can evaluate them and choose the best.|
 | Actors | Admin/Tester|
-| Goal |  |
-| Trigger | |
-| Preconditions |  |
-| Post conditions |  |
-| Basic Flow | <ol><li></li></ol> |
-| Exceptions | &nbsp;&nbsp; |
+| Goal | add multiple keyword generations algorithm   |
+| Trigger |Admin clicks on add algorithm |
+| Preconditions | Admin have a algorithm for keyword generation |
+| Post conditions | algorithm is added   |
+| Basic Flow | <ol><li>Admin logs into the admin page</li><li>System display default admin page </li><li>Admin clicks on keyword algorithm page </li><li>System display algorithm page</li><li>Admin clicks on add algorithm </li> <li>Admin enters algorithm and save</li><li>System shows new algorithm that is added.</li></ol> |
+| Exceptions |1.1 login information is wrong. <br/>1.1.1 System prompts user “ login information is incorrect , please try again”. |
 | Constraints | |
 | Related ||
 
@@ -180,16 +172,16 @@
 
 |Admin 2.05|  |
 |---|---|
-| Use Case Name ||
+| Use Case Name |result_batch|
 | Description |As an admin, I want to enter a <keyword, approach> pair in batch mode, that returns the set of professors and keywords for that approach. |
 | Actors | Admin/Tester|
 | Goal | System display the result for the keyword and approach pair|
-| Trigger |tester click on search icon |
+| Trigger |Admin search for keyword and approach |
 | Preconditions | Tester know the keyword and approach |
 | Post conditions | result is displayed |
-| Basic Flow | <ol><li>Tester enters keyword and approach in “<keyword, approach>” format</li><li>Tester click on search</li> <li>system returns the set of professor and the keywords for that approach. </li></ol> |
-| Exceptions | &nbsp;&nbsp; |
-| Constraints | |
+| Basic Flow | <ol><li>Tester logs into the admin page</li><li>System display default admin page </li><li>Tester clicks on keyword algorithm page </li><li>System display algorithm page</li><li>Test goes to Batch mode by click on “batch mode”.</li> <li>Tester enters keyword and approach in “<keyword, approach>” format</li><li>Tester click on search</li> <li>system returns the set of professor and the keywords for that approach. </li></ol> |
+| Exceptions |1.1 tester enter wrong login information <br/> 1.1.1 system prompts tester “login information is incorrect, please try again”  <br/>8.1 if there is no result. <br/>8.1.1 System display “no result. Please check your keyword or approach.” |
+| Constraints |System must have at least one keyword generation algorithm. |
 | Related ||
 
 ---
@@ -201,11 +193,11 @@
 | Description |As a admin, I want to save results of batch mode tests to a file.|
 | Actors | Admin/Tester|
 | Goal | Get the result to a file |
-| Trigger |tester search for keyword |
-| Preconditions | |
-| Post conditions | Test get a file contains the result |
-| Basic Flow | <ol><li></li></ol> |
-| Exceptions | &nbsp;&nbsp; |
+| Trigger |Tester clicks save batch icon in batch mode |
+| Preconditions |there must be a result |
+| Post conditions | Tester gets a file contains the result |
+| Basic Flow | <ol><li>Tester logs into the admin page</li><li>System display default admin page </li><li>Tester clicks on keyword algorithm page </li><li>System display algorithm page</li><li>Test goes to Batch mode by click on “batch mode”.</li> <li>Tester enters keyword and approach in “<keyword, approach>” format</li><li>Tester click on search</li> <li>system returns the set of professor and the keywords for that approach. </li><li> Tester clicks on “save Batch” </li> <li>System display a window, Tester can enter a name for the file</li><li>Tester enter the name and click save</li> <li>file is saved </li></ol> |
+| Exceptions |1.1 tester enter wrong login information<br/> 1.1.1 system prompts tester “login information is incorrect, please try again” <br/> 8.1 if there is no result.<br/> 8.1.1 System display “no result. Please check your keyword or approach.”<br/> 9.1 if tester leave the file name empty, <br/>9.1.1. System prompts “file name cannot be empty”.   |
 | Constraints | |
 | Related ||
 ---
