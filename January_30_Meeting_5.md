@@ -12,4 +12,7 @@
 
 # we have two search services and we have to come up with our own algorithms for keyword extraction
 
-* ali and maryum are gonna send us example files. We want an endpoint from both of the algorithms, Eleni will look into this
+* ali and maryum are gonna send us example files. We want an endpoint from both of the algorithms, Eleni will look into this. JK spencer will.
+
+Before we werent gonna store all the text but now we will. We will store everything. 
+We also need a dictionary of terms now.
