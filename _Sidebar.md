@@ -5,5 +5,5 @@
     * [Project Overview](Project_Overview) <br/>
     * [User stories](User_Stories) <br/>
     * [Use cases](Use_Cases) <br/>
-    * [UML](UML) <br/>
+    * [Technical Documentation](Technical Documentation) <br/>
     * [UI Navigation](UI_Navigation) <br/>
