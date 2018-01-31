@@ -4,3 +4,4 @@
 * [January 28](January_28_Meeting_4)
 * [January 30](January_30_Meeting_5)
 * [January 31](January_31_Meeting_6)
+    * Specer, Renee, Diego, Github
