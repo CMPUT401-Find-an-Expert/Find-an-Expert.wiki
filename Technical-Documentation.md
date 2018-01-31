@@ -1,5 +1,7 @@
-### [Component/Deployment Diagram](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/images/uml/Component_Diagram.png)
+## [Component/Deployment Diagram](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/images/uml/Component_Diagram.png)
 ![](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/images/uml/Component_Diagram.png)
+
+***
 
 ## Class Diagrams
 Class diagrams that relate to the functionality of individual components. When complete there will also be a short description of the purpose of that component.
