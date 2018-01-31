@@ -2,15 +2,15 @@
 ## **1:** Search - need to have
 * **1.01** As a user, I want my queries to be spell checked
 * **1.02** As a user, I want multiword phrases handled as a single search, so concepts are grouped
-* **1.03** As a user, I want to be able to search faculty names from the department of biology, chemistry or earth and atmospheric sciences only
+* **1.03** As a user, I want to be able to retrieve faculty names from the department of biology, chemistry or earth and atmospheric sciences only as a pilot test, but I want the keyword construction algorithms to be applicable to all departments.
 * **1.04** As a user, I want to be able to write simple boolean queries
 * **1.05** As a user, I want a search to return all relevant faculty members plus their entire keyword set
-* **1.06** As a user, I want keyword sources to include orcID and researcher ID
+* **1.06** As a user, I want keyword construction algorithms that incrementally consult and combine material available from these sources in order to construct the keyword set:   orcID and researcher ID pages; google scholar page; NSERC grant lay paragraphs supplied by David Turner, and on the standardized departmental web pages for faculty members
 * **1.07** as a user, I want the keywords to update as new information arrives
 
 ## **2:** Admin - need to have
-* **2.01** As an admin, I want to go in and change professors information
-* **2.02** As an admin, I want to go in and add newly hired professors
+* **2.01** As an admin, I want to go in and adjust professors keywords and not have that my information clobbered if the keyword construction algorithms are re-run on that professor. 
+* **2.02** As an admin, I want to go in and add newly hired professors, with whatever information is needed for the keyword construction algorithms to run for them.
 * **2.03** As an admin, I want the system to interface with the forum, and extract professor information.
 * **2.04** As an admin, I want multiple keyword generations algorithms so I can evaluate them and choose the best.
 * **2.05** As an admin, I want to enter a <keyword, approach> pair in batch mode, that returns the set of professors and keywords for that approach.
@@ -18,8 +18,8 @@
 
 ---
 ## Search - nice to have
-* As a user, I want suggested scientific terms when I search laymen terms
-* As a user, I want keyword sources to include NSERC lay paragraphs, faculty web pages, department classifications and science news
+* As a user, I want suggested scientific terms when I search laymen terms or  suggested alternative terms if the terms I used return a null set. 
+* As a user, I want keyword sources to include science news.
 * As a user, I want to see why these terms came up or which documents these terms came from
 * As a user, I want to compare the professors that came up in my search
 * As a user, I want facet filtering 
