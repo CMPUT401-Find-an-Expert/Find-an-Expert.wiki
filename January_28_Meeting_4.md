@@ -16,6 +16,7 @@
 * what does interface with the forum mean?
 * go over our use cases
 * batch definitions?
+* admin changing information not key words?
 
 # what people will have done by wednesday:
 * Garry and Lane will finish UML
