@@ -36,4 +36,13 @@
 | Sajed's keyword-based expertise finding algorithm | Masters student Ali Sajedi has been working on this and he will share it with us |
 | solr | Solr is an open source search platform. It includes full-text search, hit highlighting, faceted search, real-time indexing, etc |
 
+
+|Coding terms|  |
+| --- | --- |
+| <b>Term</b> | <b>Description</b> |
+| To Do | Assignee has not started work on it |
+| In progress | Assignee is currently working on it |
+| In review | You should have a pull request done and it needs to be reviewed or there have been requests to change lines of code in a pull request |
+| Done | Code is merged in to master branch |
+
  
