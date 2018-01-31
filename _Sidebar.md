@@ -5,5 +5,5 @@
     * [Project Overview](Project_Overview) <br/>
     * [User stories](User_Stories) <br/>
     * [Use cases](Use_Cases) <br/>
-    * [Technical Documentation](Technical_Documentation) <br/>
+    * [Technical Documentation](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Technical-Documentation) <br/>
     * [UI Navigation](UI_Navigation) <br/>
