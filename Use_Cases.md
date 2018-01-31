@@ -1,6 +1,13 @@
 [1. Search](#search)
 
 [2. Admin](#admin)
+
+[3. Scraper](#scraper)
+
+[4. Key Generator](#key_generator)
+
+
+
 ## Search
 
 
@@ -203,3 +210,138 @@
 ---
 
 
+
+
+
+
+
+
+
+# this is not done, mandy will work on it later
+
+
+---
+## Scraper
+| Scraper 3.01|  |
+|---|---|
+| Use Case Name | Approved_URL's |
+| Description | As a scraper, I only want to process a subset of approved URL's |
+| Actors | Scrapper |
+| Goal | System gives scrapper correct URL's which have been preselected by client |
+| Trigger | System is instructed to update data because a new URL was found or new prof was found etc |
+| Preconditions | Scrapper has a database of faculty members |
+| Post conditions | System will start to scrap website |
+| Basic Flow | <ol>
+<li>Scraper is given URL's </li>
+<li>scraper gathers information into a scrapp </li>
+<li>Scraper stores information into a database </li>
+</ol> |
+| Exceptions | **5.1.** If there is no result matches the corrected keyword. <br/>**5.1.1.** System displays “ No Results Found” &nbsp; |
+| Related | US |
+| Tests | | 
+
+
+| Scraper 3.02|  |
+|---|---|
+| Use Case Name | URL_and_data_source |
+| Description | As a scraper, I want to receive a URL and its data source type (OrcID, researchId), so I can extract relevant information. |
+| Actors | User|
+| Goal | System gives user correct word when user entered a wrong word. |
+| Trigger | User click on the search icon. |
+| Preconditions | User types an incorrect word |
+| Post conditions | System shows the result of the correct word. |
+| Basic Flow | <ol>
+<li>The user enters an incorrect word. </li>
+<li>The user starts the serach. </li>
+<li>System shows the result of the incorrect woct words. </li>
+<li>The user clicks on the suggested word. </li>
+<li>System shows the result of suggested word. </li>
+</ol> |
+| Exceptions | **5.1.** If there is no result matches the corrected keyword. <br/>**5.1.1.** System displays “ No Results Found” &nbsp; |
+| Related ||
+| Tests | | 
+
+| Scraper 3.03|  |
+|---|---|
+| Use Case Name | similar_web_format |
+| Description | As a scraper, I want webpages of the same data source type to have a similar format. |
+| Actors | User|
+| Goal | System gives user correct word when user entered a wrong word. |
+| Trigger | User click on the search icon. |
+| Preconditions | User types an incorrect word |
+| Post conditions | System shows the result of the correct word. |
+| Basic Flow | <ol>
+<li>The user enters an incorrect word. </li>
+<li>The user starts the serach. </li>
+<li>System shows the result of the incorrect woro the correct words. </li>
+<li>The user clicks on the suggested word. </li>
+<li>System shows the result of suggested word. </li>
+</ol> |
+| Exceptions | **5.1.** If there is no result matches the corrected keyword. <br/>**5.1.1.** System displays “ No Results Found” &nbsp; |
+| Related ||
+| Tests | | 
+
+
+
+
+---
+## Key_Generator
+| Key Generator 4.01|  |
+|---|---|
+| Use Case Name | contains_data_types |
+| Description | As a key generator, I want recieve an object that contains title, body, URL, date, location, etc. from a professors work. |
+| Actors | User|
+| Goal | System gives user correct word when user entered a wrong word. |
+| Trigger | User click on the search icon. |
+| Preconditions | User types an incorrect word |
+| Post conditions | System shows the result of the correct word. |
+| Basic Flow | <ol>
+<li>The user enters an incorrect word. </li>
+<li>The user starts the serach. </li>
+<li>System shows the result of the incorrect words. </li>
+<li>The user clicks on the suggested word. </li>
+<li>System shows the result of suggested word. </li>
+</ol> |
+| Exceptions | **5.1.** If there is no result matches the corrected keyword. <br/>**5.1.1.** System displays “ No Results Found” &nbsp; |
+| Related ||
+| Tests | | 
+
+| Key Generator 4.02|  |
+|---|---|
+| Use Case Name | multiple_generating_approaches |
+| Description | As a key generator, I want to be able to use multiple generating approaches. |
+| Actors | User|
+| Goal | System gives user correct word when user entered a wrong word. |
+| Trigger | User click on the search icon. |
+| Preconditions | User types an incorrect word |
+| Post conditions | System shows the result of the correct word. |
+| Basic Flow | <ol>
+<li>The user enters an incorrect word. </li>
+<li>The user starts the serach. </li>
+<li>System shows the result of the incorre correct words. </li>
+<li>The user clicks on the suggested word. </li>
+<li>System shows the result of suggested word. </li>
+</ol> |
+| Exceptions | **5.1.** If there is no result matches the corrected keyword. <br/>**5.1.1.** System displays “ No Results Found” &nbsp; |
+| Related ||
+| Tests | | 
+
+| Key Generator 4.03| change_approach |
+|---|---|
+| Use Case Name | Approved_URL's |
+| Description | As a key generator, I want to be able to change which approach(es) I use. |
+| Actors | User|
+| Goal | System gives user correct word when user entered a wrong word. |
+| Trigger | User click on the search icon. |
+| Preconditions | User types an incorrect word |
+| Post conditions | System shows the result of the correct word. |
+| Basic Flow | <ol>
+<li>The user enters an incorrect word. </li>
+<li>The user starts the serach. </li>
+<li>System shows the result of the incorrect word and prompt user ct words. </li>
+<li>The user clicks on the suggested word. </li>
+<li>System shows the result of suggested word. </li>
+</ol> |
+| Exceptions | **5.1.** If there is no result matches the corrected keyword. <br/>**5.1.1.** System displays “ No Results Found” &nbsp; |
+| Related ||
+| Tests | | 
