@@ -6,7 +6,7 @@
 
 [4. Key Generator](#key_generator)
 
-
+[5. Search Engine](#search_engine)
 
 ## Search
 
@@ -345,3 +345,69 @@
 | Exceptions | **5.1.** If there is no result matches the corrected keyword. <br/>**5.1.1.** System displays “ No Results Found” &nbsp; |
 | Related ||
 | Tests | | 
+---
+##search_engine
+
+|Search_Engine 5.01|  |
+|---|---|
+| Use Case Name |process_queries |
+| Description |As a search engine, I want to process user queries. |
+| Actors | Search Engine|
+| Goal |Search engine  gets result for the queries  |
+| Trigger |API send queries to search engine when user does the search|
+| Preconditions | receive queries from API|
+| Post conditions | gets the result base on the queries |
+| Basic Flow | <ol><li>User does the search</li><li>API receive the queries and sends it to search engine</li><li>search engine evaluate the queries and gets the result from database</li></ol> |
+| Exceptions | |
+| Constraints | |
+| Related ||
+---
+ 
+
+|Search_Engine 5.02|  |
+|---|---|
+| Use Case Name |batch_queries |
+| Description | As a search engine, I want to process batch user queries, where the user specifies which approach type and key word they want. |
+| Actors | Search Engine|
+| Goal |search engine gets the result of specifies approach type and keyword. |
+| Trigger |Admin starts batch mode search|
+| Preconditions |search engine gets queries from the admin |
+| Post conditions |batch queries is processed. |
+| Basic Flow | <ol><li></li></ol> |
+| Exceptions | |
+| Constraints | |
+| Related ||
+---
+
+
+|Search_Engine 5.03|  |
+|---|---|
+| Use Case Name |keyword_index |
+| Description |As a search engine, I want an index with keywords from the key generator. |
+| Actors | Search Engine|
+| Goal | search engine gets index with keywords from key generator |
+| Trigger ||
+| Preconditions ||
+| Post conditions | search engine gets index |
+| Basic Flow | <ol><li></li></ol> |
+| Exceptions | |
+| Constraints | |
+| Related ||
+---
+
+|Search_Engine 5.04|query_expansion  |
+|---|---|
+| Use Case Name | |
+| Description |As a search engine, I want to handle query expansion. |
+| Actors | Search Engine|
+| Goal |  |
+| Trigger ||
+| Preconditions | |
+| Post conditions | |
+| Basic Flow | <ol><li></li></ol> |
+| Exceptions | |
+| Constraints | |
+| Related ||
+---
+
+
