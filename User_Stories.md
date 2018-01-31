@@ -40,7 +40,7 @@
 ## **4:** Key Generator
 * **4.01** As a key generator, I want recieve an object that contains title, body, URL, date, location, etc. from a professors work.
 * **4.02** As a key generator, I want to be able to use multiple generating approaches.
-* **4.03** AS a key generator, I want to be able to update which generation approaches in use.
+* **4.03** As a key generator, I want to be able to change which approach(es) I use.
 
 ## **5:** Search Engine
 * **5.01** As a search engine, I want to process user queries.
