@@ -21,7 +21,7 @@
 | Post conditions | System shows the result of the correct word. |
 | Basic Flow | <ol><li>The user enters an incorrect word. </li><li>The user starts the serach. </li><li>System shows the result of the incorrect word and prompt user to the correct words. </li><li>The user clicks on the suggested word. </li><li>System shows the result of suggested word. </li></ol> |
 | Exceptions | **5.1.** If there is no result matches the corrected keyword. <br/>**5.1.1.** System displays “ No Results Found” &nbsp; |
-| Related ||
+| Tests | <li>Try search with simple English word</li> <li>Try search with misspelled word</li><li>try search with random combination of letters.</li> |
 
 ---
 
@@ -36,13 +36,14 @@
 | Post conditions | System display the result of the phrase |
 | Basic Flow | <ol><li>The User enter multiple keywords</li><li>The User clicks on the search icon</li><li>System display the result of the phase </li></ol> |
 | Exceptions | **3.1.** If there is no result matches the keyword. <br/> **3.1.1.** System displays “ No Results Found” |
-| Related ||
+| Tests | <li>Try search for simple two word phrase</li><li> try search for more more than two word phrase</li> <li>try search for meaningless phrase</li> |
+
 ---
 
 |Search 1.03|  |
 |---|---|
 | Use Case Name |search_name|
-| Description |As a user, I want to be able to search faculty names |
+| Description |As a user, I want to be able to retrieve faculty names from the department of biology, chemistry or earth and atmospheric sciences only as a pilot test, but I want the keyword construction algorithms to be applicable to all departments. |
 | Actors | User|
 | Goal | System display the result that matches the name. |
 | Trigger |User click on the search icon |
@@ -50,7 +51,8 @@
 | Post conditions | System display the result of faculty member. |
 | Basic Flow | <ol><li>The user enters a faculty member’s name</li><li>The user clicks on the search icon</li><li>System display all the faculty members that matches the name</li></ol> |
 | Exceptions | 3.1 there is no faculty member matches the name. <br/> 3.1.1 System displays “ No Results Found”&nbsp; |
-| Related ||
+| Tests | |
+
 
 ---
 |Search 1.04|  |
@@ -64,7 +66,8 @@
 | Post conditions | System display the result that satisfy the Boolean query|
 | Basic Flow | <ol><li>The user enters keywords with “and” and “or” </li> <li>The User click on search icon </li> <li>System display the result that satisfy the queries </li></ol> |
 | Exceptions | 3.1 If there is no result that satisfy the queries. <br/> 3.1.1 System displays “ No Results Found”&nbsp; |
-| Related ||
+| Tests | <li>try search for keywords connected by "or" </li> <li>try search for  keywords connected by "and"</li> <li>try search for keywords connected by both "or" and "and" </li> <li>try search for keywords with "or" or "and" used more than once</li>|
+
 
 ---
 |Search 1.05|  |
@@ -78,13 +81,14 @@
 | Post conditions | System display the result that matches the keyword |
 | Basic Flow | <ol><li>The user enters a keyword</li><li>The user clicks on the search icon</li> <li>System display the result</li></ol> |
 | Exceptions | 3.1 If there is no result that matches the keyword <br/>3.1.1 System displays “ No Results Found” &nbsp; |
-| Related ||
+| Tests |<li>try single word keyword</li> <li>try multiple word phrase</li> <li>try boolean queries</li> |
+
 
 ---
 |Search 1.06|  |
 |---|---|
 | Use Case Name |source_id|
-| Description |As a user, I want keyword sources to include orcID and researcher ID |
+| Description |As a user, I want keyword construction algorithms that incrementally consult and combine material available from these sources in order to construct the keyword set:  orcID and researcher ID pages; google scholar page; NSERC grant lay paragraphs supplied by David Turner, and on the standardized deparmental web pages for faculty members |
 | Actors | User|
 | Goal |User sees the orcID and researcher ID |
 | Trigger |user hover the cursor over the keyword. |
@@ -92,7 +96,7 @@
 | Post conditions | orcID and researcherID is displayed |
 | Basic Flow | <ol><li>User searches for professors</li><li>system display the results with keywords</li> <li>user  hover the cursor over the keyword</li><li>System display the orcID and researcherID</li></ol> |
 | Exceptions | 4.1 if professor does not have orcID and researcherID.<br/> 4.1.1 System display “no orcID and ResearcherID”.|
-| Related ||
+| Tests | |
 
 ---
 |Search 1.07|  |
@@ -101,29 +105,29 @@
 | Description |As a user, I want the keywords to update as new information arrives|
 | Actors | User|
 | Goal |keyword is updated when there is new information |
-| Trigger |  |
+| Trigger | when new information is updated |
 | Preconditions | there is new information to use for updating keyword  |
 | Post conditions | keywords is updated   |
-| Basic Flow | <ol><li></li></ol> |
-| Exceptions | |
-| Constraints | |
-| Related ||
+| Basic Flow | <ol><li>Admin adds new information to a professor</li><li>new keywords is generated by keyword generator</li><li>keyword generator sends the keyword to database</li><li>database sends index to API</li></ol> |
+| Exceptions |2.1 if no new keywords is generated <br/> 2.1.1 no data will be send to database <br/> |
+| Constraints | there is existing professor that has keywords.|
+| Tests | <li>admin enters valid information</li> <li>admin enters invalid information</li> <li>admin enters a large amount of information</li>|
 
 ---
 ## Admin
 |Admin 2.01|  |
 |---|---|
 | Use Case Name |edit_info|
-| Description |As an admin, I want to go in and change professors information|
+| Description |As an admin, I want to go in and adjust professors keywords and not have that my information clobbered if the keyword construction algorithms are re-run on that professor. |
 | Actors | Admin|
 | Goal |  Professor’s  information is changed |
 | Trigger | Admin clicks on the professor’s name that they want to edit. |
 | Preconditions | there is new information for professor |
 | Post conditions | professors information is changed |
-| Basic Flow | <ol><li>Admin logs into the admin page</li><li>System display default admin page </li> <li>Admin clicks on professors page</li><li>System display professor page</li> <li>Admin chose a professor.</li><li>Admin enter new information about the professor</li><li>Admin click on the save icon</li> <li>New information is saved </li></ol> |
-| Exceptions |1.1 login information is wrong. <br/>1.1.1 System prompts user “ login information is incorrect , please try again”.  |
+| Basic Flow | <ol><li>System display professor page</li> <li>Admin chose a professor.</li><li>Admin enter new keyword</li><li>Admin click on the save icon</li> <li>New keyword is added to the keyword </li></ol> |
+| Exceptions |  |
 | Constraints | there must be at least one professor |
-| Related ||
+| Tests |<li>Admin enters multiple keywords</li>|
 
 ---
 
@@ -131,16 +135,16 @@
 |Admin 2.02|  |
 |---|---|
 | Use Case Name |add_prof|
-| Description |As an admin, I want to go in and add newly hired professors|
+| Description | As an admin, I want to go in and add newly hired professors, with whatever information is needed for the keyword construction algorithms to run for them.|
 | Actors | Admin|
 | Goal | new professor is added to the system |
 | Trigger | Admin clicks on add button |
 | Preconditions | Admin knows information about the professor |
 | Post conditions | professor is added|
-| Basic Flow | <ol><li>Admin logs into the admin page</li><li>System display default admin page </li> <li>Admin clicks on professors page</li><li>System display professor page</li> <li>Admin clicks on add professor</li><li>System display add professor page</li><li>Admin enters the information and save</li><li>System shows the new professor  in the professor page</li></ol> |
-| Exceptions |1.1 login information is wrong. <br/>1.1.1 System prompts user “ login information is incorrect , please try again”.   |
-| Constraints | |
-| Related ||
+| Basic Flow | <ol><li>System display professor page</li> <li>Admin clicks on add professor</li><li>System display add professor page</li><li>Admin enters the information and save</li><li>System shows the new professor in the professor page</li></ol> |
+| Exceptions | 3.1 if professor already exist in the system<br/> 3.1.1 System display "Professor already exist". |
+| Constraints | professor is not already in the system|
+| Tests |<li>admin enters a new professor with valid information</li> <li>admin enters a new professor with invalid information</li> <li>admin enters a new professor with no information </li>|
 
 ---
 
@@ -150,13 +154,13 @@
 | Description |As an admin, I want the system to interface with the forum, and extract professor information.|
 | Actors | Admin|
 | Goal | professor information is extracted from the forum |
-| Trigger ||
-| Preconditions | |
+| Trigger |new information is available in the forum |
+| Preconditions |there is forum with information|
 | Post conditions | system interface with the forum and information is extracted |
-| Basic Flow | <ol><li></li></ol> |
-| Exceptions | &nbsp;&nbsp; |
-| Constraints | |
-| Related ||
+| Basic Flow | <ol><li>System gets data from the forum</li><li>System evaluate the data base on its format using keyword generator.</li></ol> |
+| Exceptions | 1.1 if there is no data <br/> 1.1.1 no information is extracted.  |
+| Tests | <li>Test with forum that has no data</li> <li>Test with forum that has large amount of data.</li>|
+
 ---
 
 |Admin 2.04|  |
@@ -168,10 +172,10 @@
 | Trigger |Admin clicks on add algorithm |
 | Preconditions | Admin have a algorithm for keyword generation |
 | Post conditions | algorithm is added   |
-| Basic Flow | <ol><li>Admin logs into the admin page</li><li>System display default admin page </li><li>Admin clicks on keyword algorithm page </li><li>System display algorithm page</li><li>Admin clicks on add algorithm </li> <li>Admin enters algorithm and save</li><li>System shows new algorithm that is added.</li></ol> |
-| Exceptions |1.1 login information is wrong. <br/>1.1.1 System prompts user “ login information is incorrect , please try again”. |
+| Basic Flow | <ol><li>System display algorithm page</li><li>Admin clicks on add algorithm </li> <li>Admin enters algorithm and save</li><li>System shows new algorithm that is added.</li></ol> |
+| Exceptions | |
 | Constraints | |
-| Related ||
+| Tests | N/A |
 
 ---
 
@@ -185,11 +189,10 @@
 | Trigger |Admin search for keyword and approach |
 | Preconditions | Tester know the keyword and approach |
 | Post conditions | result is displayed |
-| Basic Flow | <ol><li>Tester logs into the admin page</li><li>System display default admin page </li><li>Tester clicks on keyword algorithm page </li><li>System display algorithm page</li><li>Test goes to Batch mode by click on “batch mode”.</li> <li>Tester enters keyword and approach in “<keyword, approach>” format</li><li>Tester click on search</li> <li>system returns the set of professor and the keywords for that approach. </li></ol> |
-| Exceptions |1.1 tester enter wrong login information <br/> 1.1.1 system prompts tester “login information is incorrect, please try again”  <br/>8.1 if there is no result. <br/>8.1.1 System display “no result. Please check your keyword or approach.” |
+| Basic Flow | <ol><li>System display algorithm page</li><li>Test goes to Batch mode by click on “batch mode”.</li> <li>Tester enters keyword and approach in “<keyword, approach>” format</li><li>Tester click on search</li> <li>system returns the set of professor and the keywords for that approach. </li></ol> |
+| Exceptions |5.1 if there is no result. <br/>5.1.1 System display “no result. Please check your keyword or approach.” |
 | Constraints |System must have at least one keyword generation algorithm. |
-| Related ||
-
+| Tests | <li>try simple keyword such as "biology"</li> <li>try keyword that is random combination of english letter</li><li>try complex keyword </li><li>try Boolean query keyword </li>|
 ---
 
 
@@ -200,12 +203,12 @@
 | Actors | Admin/Tester|
 | Goal | Get the result to a file |
 | Trigger |Tester clicks save batch icon in batch mode |
-| Preconditions |there must be a result |
+| Preconditions | Tester know keywords and apporaches |
 | Post conditions | Tester gets a file contains the result |
-| Basic Flow | <ol><li>Tester logs into the admin page</li><li>System display default admin page </li><li>Tester clicks on keyword algorithm page </li><li>System display algorithm page</li><li>Test goes to Batch mode by click on “batch mode”.</li> <li>Tester enters keyword and approach in “<keyword, approach>” format</li><li>Tester click on search</li> <li>system returns the set of professor and the keywords for that approach. </li><li> Tester clicks on “save Batch” </li> <li>System display a window, Tester can enter a name for the file</li><li>Tester enter the name and click save</li> <li>file is saved </li></ol> |
-| Exceptions |1.1 tester enter wrong login information<br/> 1.1.1 system prompts tester “login information is incorrect, please try again” <br/> 8.1 if there is no result.<br/> 8.1.1 System display “no result. Please check your keyword or approach.”<br/> 9.1 if tester leave the file name empty, <br/>9.1.1. System prompts “file name cannot be empty”.   |
-| Constraints | |
-| Related ||
+| Basic Flow | <ol><li>System display algorithm page</li><li>Test goes to Batch mode by click on “batch mode”.</li> <li>Tester enters keyword and approach in “<keyword, approach>” format</li><li>Tester click on search</li> <li>system returns the set of professor and the keywords for that approach. </li><li> Tester clicks on “save Batch” </li> <li>System display a window, Tester can enter a name for the file</li><li>Tester enter the name and click save</li> <li>file is saved </li></ol> |
+| Exceptions | 5.1 if there is no result.<br/> 5.1.1 System display “no result. Please check your keyword or approach.”<br/> 6.1 if tester leave the file name empty, <br/>6.1.1. System prompts “file name cannot be empty”.   |
+| Constraints | there is at least one keyword generator algorithm |
+| Tests | N/A |
 ---
 
 
@@ -357,10 +360,11 @@
 | Trigger |API send queries to search engine when user does the search|
 | Preconditions | receive queries from API|
 | Post conditions | gets the result base on the queries |
-| Basic Flow | <ol><li>User does the search</li><li>API receive the queries and sends it to search engine</li><li>search engine evaluate the queries and gets the result from database</li></ol> |
-| Exceptions | |
-| Constraints | |
-| Related ||
+| Basic Flow | <ol><li>User does the search</li><li>API receive the queries and sends it to search engine</li><li>search engine evaluate the queries and sends request to database.</li><li>database gets the request send satisfying data back to search engine</li> </ol> |
+| Exceptions |3.1 if queries is invalid <br/> 3.1.1 not information is send to database, user gets no result.<br/> 4.1 if there is no satisfying data. <br/> 4.1.1 no information is sending back to search engine.  |
+| Constraints | must be online in order for search engine to communicate with database. |
+| Tests | |
+
 ---
  
 
@@ -373,10 +377,11 @@
 | Trigger |Admin starts batch mode search|
 | Preconditions |search engine gets queries from the admin |
 | Post conditions |batch queries is processed. |
-| Basic Flow | <ol><li></li></ol> |
+| Basic Flow | <ol><li>admin goes into batch mode search</li><li>admin enters in professor name and starts the search</li><li>System display result for this professor, result are shown as <name,keyword sets, and approach method> </li></ol> |
 | Exceptions | |
-| Constraints | |
-| Related ||
+| Constraints | 3.1 if no professor is found. <br/> 3.1.1 display "Professor not found". |
+| Tests | |
+
 ---
 
 
@@ -386,13 +391,13 @@
 | Description |As a search engine, I want an index with keywords from the key generator. |
 | Actors | Search Engine|
 | Goal | search engine gets index with keywords from key generator |
-| Trigger ||
-| Preconditions ||
+| Trigger |search engine request keyword|
+| Preconditions |there is keyword index in key generator.|
 | Post conditions | search engine gets index |
-| Basic Flow | <ol><li></li></ol> |
+| Basic Flow | <ol><li>key generator generates index with keywords</li><li>key generator sends index to the database</li><li>database gets request from search engine</li> <li>search engine gets index of keywords from database</li></ol> |
 | Exceptions | |
 | Constraints | |
-| Related ||
+| Tests | |
 ---
 
 |Search_Engine 5.04|query_expansion  |
@@ -407,7 +412,7 @@
 | Basic Flow | <ol><li></li></ol> |
 | Exceptions | |
 | Constraints | |
-| Related ||
+| Tests | |
 ---
 
 
