@@ -43,6 +43,6 @@
 | To Do | Assignee has not started work on it |
 | In progress | Assignee is currently working on it |
 | In review | You should have a pull request done and it needs to be reviewed or there have been requests to change lines of code in a pull request |
-| Done | Code is merged in to master branch |
+| Done | Code is merged in to master branch and is fully tested|
 
  
