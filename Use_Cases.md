@@ -219,7 +219,6 @@
 
 
 
-# this is not done, mandy will work on it later
 
 
 ---
@@ -228,61 +227,44 @@
 |---|---|
 | Use Case Name | Approved_URL's |
 | Description | As a scraper, I only want to process a subset of approved URL's |
-| Actors | Scrapper |
+| Actors | Scraper, Admin |
 | Goal | System gives scrapper correct URL's which have been preselected by client |
-| Trigger | System is instructed to update data because a new URL was found or new prof was found etc |
+| Trigger | System is instructed to update/start data because we wanted to generate data, a new URL was found or new prof was found etc |
 | Preconditions | Scrapper has a database of faculty members |
-| Post conditions | System will start to scrap website |
-| Basic Flow | <ol>
-<li>Scraper is given URL's </li>
-<li>scraper gathers information into a scrapp </li>
-<li>Scraper stores information into a database </li>
-</ol> |
-| Exceptions | **5.1.** If there is no result matches the corrected keyword. <br/>**5.1.1.** System displays “ No Results Found” &nbsp; |
+| Post conditions | System will start to scrape website |
+| Basic Flow | <ol><li>Scraper is given URL's </li><li>scraper gathers information into a scrapp </li><li>Scraper stores information into a database </li></ol> |
+| Exceptions | **2.1.** If there is  a bad URL the scrapper will not generate any database information<br/>|
 | Related | US |
-| Tests | | 
+| Tests | <li>Give the scraper an invalid URL</li><li>Give the scrapper a blank webpage</li><li>Give the scrapper a huge webpage with a lot of info</li>| 
 
-
+---
 | Scraper 3.02|  |
 |---|---|
 | Use Case Name | URL_and_data_source |
 | Description | As a scraper, I want to receive a URL and its data source type (OrcID, researchId), so I can extract relevant information. |
-| Actors | User|
-| Goal | System gives user correct word when user entered a wrong word. |
-| Trigger | User click on the search icon. |
-| Preconditions | User types an incorrect word |
-| Post conditions | System shows the result of the correct word. |
-| Basic Flow | <ol>
-<li>The user enters an incorrect word. </li>
-<li>The user starts the serach. </li>
-<li>System shows the result of the incorrect woct words. </li>
-<li>The user clicks on the suggested word. </li>
-<li>System shows the result of suggested word. </li>
-</ol> |
-| Exceptions | **5.1.** If there is no result matches the corrected keyword. <br/>**5.1.1.** System displays “ No Results Found” &nbsp; |
+| Actors | Scraper, Admin|
+| Goal | System gives scrapper URL and data type which admin has pre selected |
+| Trigger | System is instructed to update/start data because we wanted to generate data, a new URL was found or new prof was found etc. |
+| Preconditions | Scrapper has a database of faculty members|
+| Post conditions | System will start to scrape website |
+| Basic Flow | <ol><li>Scraper is given URL's and data type</li><li>scraper gathers information into a scrapp </li><li>Scraper stores information into a database </li></ol> |
+| Exceptions | **2.1.** If there is  a bad URL the scrapper will not generate any database information<br/>|
 | Related ||
-| Tests | | 
-
+| Tests | <li>prove the scraper is correctly storing the data types</li>  | 
+---
 | Scraper 3.03|  |
 |---|---|
 | Use Case Name | similar_web_format |
 | Description | As a scraper, I want webpages of the same data source type to have a similar format. |
-| Actors | User|
-| Goal | System gives user correct word when user entered a wrong word. |
-| Trigger | User click on the search icon. |
-| Preconditions | User types an incorrect word |
-| Post conditions | System shows the result of the correct word. |
-| Basic Flow | <ol>
-<li>The user enters an incorrect word. </li>
-<li>The user starts the serach. </li>
-<li>System shows the result of the incorrect woro the correct words. </li>
-<li>The user clicks on the suggested word. </li>
-<li>System shows the result of suggested word. </li>
-</ol> |
-| Exceptions | **5.1.** If there is no result matches the corrected keyword. <br/>**5.1.1.** System displays “ No Results Found” &nbsp; |
+| Actors | Scraper, Admin |
+| Goal | System receives webpages of the same data type and they are of similar HTML format so it is easy to scrape them |
+| Trigger | System is instructed to update/start data because we wanted to generate data, a new URL was found or new prof was found etc. |
+| Preconditions | Scrapper has a database of faculty members |
+| Post conditions | System will start to scrape website |
+| Basic Flow | <ol><li>Scraper is given URL's and data type</li><li>scraper gathers information into a scrapp </li><li>Scraper stores information into a database </li></ol> |
+| Exceptions | **2.1.** If there is a unsimilar format the scrapper will output garbage and we need to make something to handle that<br/> |
 | Related ||
-| Tests | | 
-
+| Tests | <li>Give webpage with same format</li><li>Give webpage with similar format</li><li>Give webpage with completely different format</li>| 
 
 
 
@@ -292,62 +274,33 @@
 |---|---|
 | Use Case Name | contains_data_types |
 | Description | As a key generator, I want recieve an object that contains title, body, URL, date, location, etc. from a professors work. |
-| Actors | User|
-| Goal | System gives user correct word when user entered a wrong word. |
-| Trigger | User click on the search icon. |
-| Preconditions | User types an incorrect word |
-| Post conditions | System shows the result of the correct word. |
-| Basic Flow | <ol>
-<li>The user enters an incorrect word. </li>
-<li>The user starts the serach. </li>
-<li>System shows the result of the incorrect words. </li>
-<li>The user clicks on the suggested word. </li>
-<li>System shows the result of suggested word. </li>
-</ol> |
-| Exceptions | **5.1.** If there is no result matches the corrected keyword. <br/>**5.1.1.** System displays “ No Results Found” &nbsp; |
-| Related ||
-| Tests | | 
-
+| Actors | Key Generator, Scraper|Generator all the information it needs
+| Trigger | Scrapper finishing scraping a website and has returned data|
+| Preconditions |  There is enough data to run the algorithm's and the data is properly formatted |
+| Post conditions | N/A |
+| Basic Flow | <ol><li>The key Generator gets the information </li><li>key generator starts algorithm</li></ol> |
+| Exceptions | **1.1.** There isn't enough information to run the key generation |
+| Related | |
+| Tests | <li>the key generator gets no information</li><li>the key generator gets a lot of information</li> | 
+---
 | Key Generator 4.02|  |
 |---|---|
 | Use Case Name | multiple_generating_approaches |
 | Description | As a key generator, I want to be able to use multiple generating approaches. |
-| Actors | User|
-| Goal | System gives user correct word when user entered a wrong word. |
-| Trigger | User click on the search icon. |
-| Preconditions | User types an incorrect word |
-| Post conditions | System shows the result of the correct word. |
-| Basic Flow | <ol>
-<li>The user enters an incorrect word. </li>
-<li>The user starts the serach. </li>
-<li>System shows the result of the incorre correct words. </li>
-<li>The user clicks on the suggested word. </li>
-<li>System shows the result of suggested word. </li>
-</ol> |
-| Exceptions | **5.1.** If there is no result matches the corrected keyword. <br/>**5.1.1.** System displays “ No Results Found” &nbsp; |
+| Actors | Key Generator|
+| Goal | Keyword generator will accuratly populate a database after running through a serious of keyword finding approaches |
+| Trigger | Scrapper finishing scraping a website and has returned data  |
+| Preconditions | There is enough data to run the algorithm's and the data is properly formatted |
+| Post conditions | There is a database of keywords, their professor, the data source and the algorithm it was generated by |
+| Basic Flow | <ol><li>Key generator will run multple different algorithm on all data </li><li>Key generator will populate database </li></ol> |
+| Exceptions | **1.1.** There is no data |
 | Related ||
-| Tests | | 
-
-| Key Generator 4.03| change_approach |
-|---|---|
-| Use Case Name | Approved_URL's |
-| Description | As a key generator, I want to be able to change which approach(es) I use. |
-| Actors | User|
-| Goal | System gives user correct word when user entered a wrong word. |
-| Trigger | User click on the search icon. |
-| Preconditions | User types an incorrect word |
-| Post conditions | System shows the result of the correct word. |
-| Basic Flow | <ol>
-<li>The user enters an incorrect word. </li>
-<li>The user starts the serach. </li>
-<li>System shows the result of the incorrect word and prompt user ct words. </li>
-<li>The user clicks on the suggested word. </li>
-<li>System shows the result of suggested word. </li>
-</ol> |
-| Exceptions | **5.1.** If there is no result matches the corrected keyword. <br/>**5.1.1.** System displays “ No Results Found” &nbsp; |
-| Related ||
-| Tests | | 
+| Tests | <li>test with minimal data</li><li>Test with no data</li><li>Test with a lot of data</li>| 
 ---
+
+
+
+
 
 ## Search_Engine
 
@@ -415,4 +368,17 @@
 | Tests | |
 ---
 
-
+| Search Engine 5.05|  |
+|---|---|
+| Use Case Name | change_approach |
+| Description | As a search engine, I want to be able to change which approach(es) I reveal to user |
+| Actors | Key Generator, Search Engine, User |
+| Goal | I will get a lot of data from the key word generator but I want to control what I show to the user |
+| Trigger | User does a search |
+| Preconditions | There is data in the data base |
+| Post conditions | The desired output is shown |
+| Basic Flow | <ol><li>User enters search </li><li>Search engine filters responses</li></ol> |
+| Exceptions | **2.1.** There are no responses |
+| Related | |
+| Tests | <li>There is no data from those approaches listed</li><li>There is data from the approaches listed</li> | 
+---
