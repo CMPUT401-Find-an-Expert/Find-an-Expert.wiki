@@ -13,6 +13,11 @@ Class diagrams that relate to the functionality of individual components. When c
 
 ***
 
+### [Search Engine Class Diagram](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/images/uml/Search_Engine.png)
+![](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/images/uml/Search_Engine.png)
+
+***
+
 ### [Key Generator Class Diagram](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/images/uml/Key_Generator.png)
 ![](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/images/uml/Key_Generator.png)
 
