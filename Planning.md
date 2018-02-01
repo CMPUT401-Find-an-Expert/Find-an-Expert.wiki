@@ -1,5 +1,4 @@
-![Story Map](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/documents/storymap.png)
-
+![Story Map](https://raw.githubusercontent.com/CMPUT401-Find-an-Expert/Find-an-Expert/master/documents/storymap.png)
 
 
 # High level design:
