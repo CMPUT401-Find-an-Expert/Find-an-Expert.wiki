@@ -1,4 +1,4 @@
-## [Component/Deployment Diagram](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/images/uml/Component_Diagram.png)
+[Component/Deployment Diagram](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/images/uml/Component_Diagram.png)
 <p align="center">
 <img src="https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/images/uml/Component_Diagram.png" width="90%" alt="Component Diagram"/>
 </p>
@@ -19,4 +19,10 @@ Class diagrams that relate to the functionality of individual components. When c
 ### [Key Generator Class Diagram](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/images/uml/Key_Generator.png)
 <p align="center">
 <img src="https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/images/uml/Key_Generator.png" width="90%" alt="Key Generator Class Diagram"/>
+</p>
+
+### [Data Ingester Class Diagram](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/images/uml/Data_Ingester_UML.png)
+<p align="center">
+<img src="https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/images/uml/Data_Ingester_UML.png"
+width="90%" alt="Data Ingester Class Diagram"/>
 </p>
