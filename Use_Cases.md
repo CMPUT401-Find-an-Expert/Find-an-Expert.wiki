@@ -42,16 +42,16 @@
 
 |Search 1.03|  |
 |---|---|
-| Use Case Name |search_name|
+| Use Case Name |faculty_names|
 | Description |As a user, I want to be able to retrieve faculty names from the department of biology, chemistry or earth and atmospheric sciences only as a pilot test, but I want the keyword construction algorithms to be applicable to all departments. |
 | Actors | User|
-| Goal | System display the result that matches the name. |
+| Goal | System display the result that matches the faculty name. |
 | Trigger |User click on the search icon |
-| Preconditions | User knows the faculty member’s name. |
+| Preconditions | User knows the faculty name. |
 | Post conditions | System display the result of faculty member. |
-| Basic Flow | <ol><li>The user enters a faculty member’s name</li><li>The user clicks on the search icon</li><li>System display all the faculty members that matches the name</li></ol> |
-| Exceptions | 3.1 there is no faculty member matches the name. <br/> 3.1.1 System displays “ No Results Found”&nbsp; |
-| Tests | |
+| Basic Flow | <ol><li>The user enters a faculty name</li><li>The user clicks on the search icon</li><li>System display all the faculty members that is in the faculty</li></ol> |
+| Exceptions | 3.1 there is no faculty exsit <br/> 3.1.1 System displays “ No Results Found”&nbsp; |
+| Tests | <li>Try search for biology department</li> <li>Try search for chemistry department</li> <li>try search for earth and atmospheric sciences department</li> <li>try other faculty name.</li>|
 
 
 ---
@@ -88,15 +88,15 @@
 |Search 1.06|  |
 |---|---|
 | Use Case Name |source_id|
-| Description |As a user, I want keyword construction algorithms that incrementally consult and combine material available from these sources in order to construct the keyword set:  orcID and researcher ID pages; google scholar page; NSERC grant lay paragraphs supplied by David Turner, and on the standardized deparmental web pages for faculty members |
-| Actors | User|
-| Goal |User sees the orcID and researcher ID |
-| Trigger |user hover the cursor over the keyword. |
-| Preconditions | There is keyword set for professor |
-| Post conditions | orcID and researcherID is displayed |
-| Basic Flow | <ol><li>User searches for professors</li><li>system display the results with keywords</li> <li>user  hover the cursor over the keyword</li><li>System display the orcID and researcherID</li></ol> |
-| Exceptions | 4.1 if professor does not have orcID and researcherID.<br/> 4.1.1 System display “no orcID and ResearcherID”.|
-| Tests | |
+| Description |As a Admin, I want keyword construction algorithms that incrementally consult and combine material available from these sources in order to construct the keyword set:  orcID and researcher ID pages; google scholar page; NSERC grant lay paragraphs supplied by David Turner, and on the standardized deparmental web pages for faculty members |
+| Actors | Admin/User|
+| Goal | System gets keyword sets from different sources |
+| Trigger | when new professor is added |
+| Preconditions | There is keyword source for professor |
+| Post conditions | keyword set is generated |
+| Basic Flow | <ol><li>System receive keyword source about the professor</li> <li>System sends keyword source to scraper</li><li>Scraper get text information from the keyword source</li><li>Scraper sends text to keyword generator</li><li>keyword generator generates keywords. </li></ol> |
+| Exceptions |1.1 if there is no keyword source<br/> 1.1.1 System display message " no keyword source". <br/> 1.1.2 Ask admin to enter at least one keyword source. |
+| Tests | <li>try orcID and researcher ID as keyword source</li><li>try google scholar as  keyword source</li> <li>try NSERC grant lay Paragraphs as keyword source</li><li>try standardized web pages as keyword source </li> <li>try a different page about the professor as keyword source</li>|
 
 ---
 |Search 1.07|  |
@@ -363,7 +363,7 @@
 | Basic Flow | <ol><li>User does the search</li><li>API receive the queries and sends it to search engine</li><li>search engine evaluate the queries and sends request to database.</li><li>database gets the request send satisfying data back to search engine</li> </ol> |
 | Exceptions |3.1 if queries is invalid <br/> 3.1.1 not information is send to database, user gets no result.<br/> 4.1 if there is no satisfying data. <br/> 4.1.1 no information is sending back to search engine.  |
 | Constraints | must be online in order for search engine to communicate with database. |
-| Tests | |
+| Tests | <li>try process invalid query</li> <li>try process valid query</li>|
 
 ---
  
@@ -378,9 +378,9 @@
 | Preconditions |search engine gets queries from the admin |
 | Post conditions |batch queries is processed. |
 | Basic Flow | <ol><li>admin goes into batch mode search</li><li>admin enters in professor name and starts the search</li><li>System display result for this professor, result are shown as <name,keyword sets, and approach method> </li></ol> |
-| Exceptions | |
-| Constraints | 3.1 if no professor is found. <br/> 3.1.1 display "Professor not found". |
-| Tests | |
+| Exceptions | 3.1 if no professor is found. <br/> 3.1.1 display "Professor not found".|
+| Constraints |  |
+| Tests | <li>enter a professor that exist in the database</li> <li>enter a professor that does not exist in database</li> <li>enter multiple professor name</li>|
 
 ---
 
@@ -395,20 +395,20 @@
 | Preconditions |there is keyword index in key generator.|
 | Post conditions | search engine gets index |
 | Basic Flow | <ol><li>key generator generates index with keywords</li><li>key generator sends index to the database</li><li>database gets request from search engine</li> <li>search engine gets index of keywords from database</li></ol> |
-| Exceptions | |
+| Exceptions | 4.1 if no index is received from database <br/> 4.1.1 Search engine sends empty result back to API |
 | Constraints | |
-| Tests | |
+| Tests | <li>key generator has one index</li> <li>key generator has large amount of index</li> |
 ---
 
-|Search_Engine 5.04|query_expansion  |
+|Search_Engine 5.04|  |
 |---|---|
-| Use Case Name | |
+| Use Case Name | query_expansion|
 | Description |As a search engine, I want to handle query expansion. |
 | Actors | Search Engine|
-| Goal |  |
+| Goal |Search engine handles query expansion|
 | Trigger ||
 | Preconditions | |
-| Post conditions | |
+| Post conditions | Search engine successfully handles query expansion |
 | Basic Flow | <ol><li></li></ol> |
 | Exceptions | |
 | Constraints | |
