@@ -1,24 +1,22 @@
 ## [Component/Deployment Diagram](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/images/uml/Component_Diagram.png)
-![](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/images/uml/Component_Diagram.png)
-
-***
+<p align="center">
+<img src="https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/images/uml/Component_Diagram.png" width="90%" alt="Component Diagram"/>
+</p>
 
 ## Class Diagrams
 Class diagrams that relate to the functionality of individual components. When complete there will also be a short description of the purpose of that component.
 
-***
-
 ### [Scraper Class Diagram](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/images/uml/Scraper.png)
-![](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/images/uml/Scraper.png)
-
-***
+<p align="center">
+<img src="https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/images/uml/Scraper.png" width="90%" alt="Scraper Class Diagram"/>
+</p>
 
 ### [Search Engine Class Diagram](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/images/uml/Search_Engine.png)
-![](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/images/uml/Search_Engine.png)
-
-***
+<p align="center">
+<img src="https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/images/uml/Search_Engine.png" width="90%" alt="Search Engine Class Diagram"/>
+</p>
 
 ### [Key Generator Class Diagram](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/images/uml/Key_Generator.png)
-![](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/images/uml/Key_Generator.png)
-
-***
+<p align="center">
+<img src="https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/images/uml/Key_Generator.png" width="90%" alt="Key Generator Class Diagram"/>
+</p>
