@@ -8,3 +8,4 @@
     * [Use cases](Use_Cases) <br/>
     * [Technical Documentation](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Technical-Documentation) <br/>
     * [UI Navigation](UI_Navigation) <br/>
+* [Grades](Grades) <br/>
