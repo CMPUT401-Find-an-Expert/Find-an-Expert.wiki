@@ -12,3 +12,6 @@
 
 # Maggie 
 * update story map
+
+
+Forum is usually referred to as the faculty directory 
