@@ -1,0 +1,14 @@
+Scrapper: (Mandy, Maggie)
+* by next Friday we will have the faculty pages orcid and researcher 
+
+
+# Key word generation: (michael, dennis)
+* tf-idf done by friday
+
+# Garry:
+* pushed the docker stuff
+* ingestion api from the three json data dumps
+* pipelineing state machine thing?
+
+# Maggie 
+* update story map
