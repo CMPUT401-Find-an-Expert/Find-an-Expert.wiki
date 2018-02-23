@@ -7,6 +7,6 @@ Each approach will be registered with the Keyword Generator, which will iterate 
 </p>
 
 ### Approaches 
-1. Generic - Gets word frequency approach without stopwords.
+1. Generic - Gets most frequent words without stopwords.
 2. RAKE - 
 3. TextRank - 
