@@ -42,21 +42,6 @@
 
 |Search 1.03|  |
 |---|---|
-| Use Case Name |faculty_names|
-| Description |As a user, I want to be able to retrieve faculty names from the department of biology, chemistry or earth and atmospheric sciences only as a pilot test, but I want the keyword construction algorithms to be applicable to all departments. |
-| Actors | User|
-| Goal | System display the result that matches the faculty name. |
-| Trigger |User click on the search icon |
-| Preconditions | User knows the faculty name. |
-| Post conditions | System display the result of faculty member. |
-| Basic Flow | <ol><li>The user enters a faculty name</li><li>The user clicks on the search icon</li><li>System display all the faculty members that is in the faculty</li></ol> |
-| Exceptions | 3.1 there is no faculty exsit <br/> 3.1.1 System displays “ No Results Found”&nbsp; |
-| Tests | <li>Try search for biology department</li> <li>Try search for chemistry department</li> <li>try search for earth and atmospheric sciences department</li> <li>try other faculty name.</li>|
-
-
----
-|Search 1.04|  |
-|---|---|
 | Use Case Name |Boolean_Queries|
 | Description |As a user, I want to be able to write simple Boolean queries |
 | Actors | User|
@@ -70,7 +55,7 @@
 
 
 ---
-|Search 1.05|  |
+|Search 1.04|  |
 |---|---|
 | Use Case Name |keyword_search|
 | Description | As a user, I want a search to return all relevant faculty members plus their entire keyword set|
@@ -85,7 +70,7 @@
 
 
 ---
-|Search 1.06|  |
+|Search 1.05|  |
 |---|---|
 | Use Case Name |source_id|
 | Description |As a Admin, I want keyword construction algorithms that incrementally consult and combine material available from these sources in order to construct the keyword set:  orcID and researcher ID pages; google scholar page; NSERC grant lay paragraphs supplied by David Turner, and on the standardized deparmental web pages for faculty members |
@@ -99,7 +84,7 @@
 | Tests | <li>try orcID and researcher ID as keyword source</li><li>try google scholar as  keyword source</li> <li>try NSERC grant lay Paragraphs as keyword source</li><li>try standardized web pages as keyword source </li> <li>try a different page about the professor as keyword source</li>|
 
 ---
-|Search 1.07|  |
+|Search 1.06|  |
 |---|---|
 | Use Case Name |update_keyword|
 | Description |As a user, I want the keywords to update as new information arrives|
