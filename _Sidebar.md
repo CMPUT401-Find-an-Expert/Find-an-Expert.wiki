@@ -9,4 +9,7 @@
     * [Technical Documentation](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Technical-Documentation) <br/>
     * [UI Navigation](UI_Navigation) <br/>
     * [Sprint 1 feedback from 402 student](Sprint_1_feedback) </br>
+* [Sprint 2](sprint_2) <br/>
+    * [KeyWord Generation](Keyword_Generation) <br/>
+
 * [Grades](Grades) <br/>
