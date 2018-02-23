@@ -9,3 +9,7 @@ We currently are skipping the elastic search tests until we can better mock an e
 Each 'team' is meeting again before classes start.
 
 Team development does not need docker. Docker will just be for deployment.
+
+What we will do:
+* garry will document everything he wrote, write the api for reading the publications.json 
+* Lane - take object, make to text and throw the keywords back
