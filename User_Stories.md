@@ -2,11 +2,10 @@
 ## **1:** Search - need to have
 * **1.01** As a user, I want my queries to be spell checked
 * **1.02** As a user, I want multiword phrases handled as a single search, matching the phrase in its entirety, so concepts are grouped
-* **1.03** As a user, I want to be able to retrieve faculty names from the department of biology, chemistry or earth and atmospheric sciences but I want the keyword construction algorithms to be applicable to all departments.
-* **1.04** As a user, I want to be able to write simple boolean queries with one boolean operator
-* **1.05** As a user, I want a search to return all relevant faculty members plus their entire keyword set
-* **1.06** As a user, I want keyword construction algorithms that incrementally consult and combine text available from these sources in order to construct the keyword set:   orcID and researcher ID pages; google scholar page; NSERC grant lay paragraphs supplied by David Turner, and on the standardized departmental web pages for faculty members
-* **1.07** as a user, I want the keywords to update in the database as new information arrives
+* **1.03** As a user, I want to be able to write simple boolean queries with one boolean operator
+* **1.04** As a user, I want a search to return all relevant faculty members plus their entire keyword set
+* **1.05** As a user, I want keyword construction algorithms that incrementally consult and combine text available from these sources in order to construct the keyword set:   orcID and researcher ID pages; google scholar page; NSERC grant lay paragraphs supplied by David Turner, and on the standardized departmental web pages for faculty members
+* **1.06** as a user, I want the keywords to update in the database as new information arrives
 
 ## **2:** Admin - need to have
 * **2.01** As an admin, I want to be able to adjust professors keywords and not have that my information overwritten if the keyword construction algorithms are re-run on that professor. 
