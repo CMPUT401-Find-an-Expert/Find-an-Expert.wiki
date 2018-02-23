@@ -1,0 +1,11 @@
+Garry did pipeline and CI stuff, we can make new tasks. Looks great.
+
+Mandy and Maggie are half or more than half done scrapper, boys can test their key word algorithms but everyone needs testing and documentation. 
+
+We can get a csv from the nserc site but then we have to go through and only get the ualberta info. This is a lot of work. We will deal with researcher id and orc id first.
+
+We currently are skipping the elastic search tests until we can better mock an elastic search. Currently docker is creating struggles for us to test things. We need tests for everything else though.
+
+Each 'team' is meeting again before classes start.
+
+Team development does not need docker. Docker will just be for deployment.
