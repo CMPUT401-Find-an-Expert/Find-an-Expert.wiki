@@ -13,3 +13,14 @@ Team development does not need docker. Docker will just be for deployment.
 What we will do:
 * garry will document everything he wrote, write the api for reading the publications.json 
 * Lane - take object, make to text and throw the keywords back
+
+
+Elastic search demo:
+* three things runing:
+    * run.py
+    * elastic search
+    * kabanaa - to see
+* local host: 8901
+* get gross post man
+* post a json object, with data thing, expecting a list of objects, 
+* making a post saves things, want a 200 sign, refresh now there is 400 and some, this is how the scrapper should be getting info. 
