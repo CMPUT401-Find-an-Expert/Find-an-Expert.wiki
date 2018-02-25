@@ -11,4 +11,5 @@
     * [Sprint 1 feedback from 402 student](Sprint_1_feedback) </br>
 * [Sprint 2](sprint_2) <br/>
     * [Keyword Generation](Keyword_Generation) <br/>
+    * [UI Navigation](UI_Navigation) <br/>
 * [Grades](Grades) <br/>
