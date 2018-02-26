@@ -1,7 +1,7 @@
 We are writing pytest for all of our testing. 
 
 We can see how many lines of our code are being tested by installing: <br/>
-`conda install pytest` <br/>
+`conda install pytest-cov` <br/>
 
 and then running: <br/>
 `py.test --cov-report html --cov --verbose`
