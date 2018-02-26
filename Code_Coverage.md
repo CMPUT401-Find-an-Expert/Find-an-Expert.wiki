@@ -4,7 +4,9 @@ We can see how many lines of our code are being tested by installing: <br/>
 `conda install pytest-cov` <br/>
 
 and then running: <br/>
-`py.test --cov-report html --cov --verbose`
+`py.test --cov-report html --cov --verbose --cov-config .coveragerc`
+
+We omit any files that our external to us, like the RAKE code. 
 
 It generates an html file like this one: (Generated February 25th 6pm)
 
