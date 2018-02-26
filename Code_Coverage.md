@@ -1,0 +1,11 @@
+We are writing pytest for all of our testing. 
+
+We can see how many lines of our code are being tested by installing: <br/>
+`conda install pytest` <br/>
+
+and then running: <br/>
+`py.test --cov-report html --cov --verbose`
+
+It generates an html file like this one: (Generated February 25th 6pm)
+
+![](https://raw.githubusercontent.com/CMPUT401-Find-an-Expert/Find-an-Expert/master/documents/code-coverage.png)
