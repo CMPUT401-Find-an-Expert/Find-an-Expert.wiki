@@ -8,6 +8,6 @@ and then running: <br/>
 
 We omit any files that our external to us, like the RAKE code. 
 
-It generates an html file like this one: (Generated February 25th 6pm)
+It generates an html file like this one: (Generated February 26th 3pm)
 
 ![](https://raw.githubusercontent.com/CMPUT401-Find-an-Expert/Find-an-Expert/master/documents/code-coverage.png)
