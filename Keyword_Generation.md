@@ -7,4 +7,4 @@ for sprint 2 we have started:
 4. [TFIDF](https://en.wikipedia.org/wiki/Tf%E2%80%93idf) - Built into Elastic
 
 ### Tests
-We test if each algorithm works and produces some scores for each keyword from documents. We have run coverage tests to make sure we are hitting majority of the files. 
+We test if each algorithm works and produces some scores for each keyword from documents. We have run coverage tests and every file has 100% coverage.
