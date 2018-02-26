@@ -7,6 +7,6 @@
 * [February 9](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/February_9_Meeting_7) (team meeting)
 * [February 16](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/February_16_Meeting_8) (team meeting)
 * [February 23](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/February_23_Meeting_9) (reading week meeting with team)
-* [February 25](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/February_25_Meeting_10) (reading week meeting with team)
+* [February 25](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/February_25_Meeting_10) (massive work session)
 
 
