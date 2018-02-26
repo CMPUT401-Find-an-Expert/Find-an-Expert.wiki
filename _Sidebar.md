@@ -11,6 +11,7 @@
     * [Sprint 1 feedback from 402 student](Sprint_1_feedback) </br>
 * [Sprint 2](sprint_2) <br/>
     * [Keyword Generation](Keyword_Generation) <br/>
+    * [Code Coverage](Code_Coverage) <br/>
 * [Sprint 3](sprint_3) <br/>
 * [Sprint 4](sprint_4) <br/>
 * [Grades](Grades) <br/>
