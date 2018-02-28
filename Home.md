@@ -1,6 +1,6 @@
 Welcome to the Find-an-Expert wiki!
 
-Team: <br/>
+**Team:** <br/>
 Garry Bullock <br/>
 Maggie Orlick <br/>
 Mandy Meindersma <br/>
