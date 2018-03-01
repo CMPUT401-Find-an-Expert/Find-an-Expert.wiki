@@ -13,7 +13,7 @@
     * [Keyword Generation](Keyword_Generation) <br/>
     * [Scraper](Scraper)<br/>
     * [Code Coverage](Code_Coverage) <br/>
-    * [Results](Results) <br/>
+    * [Results](Sprint_2_Results) <br/>
 * [Sprint 3](sprint_3) <br/>
 * [Sprint 4](sprint_4) <br/>
 * [Grades](Grades) <br/>
