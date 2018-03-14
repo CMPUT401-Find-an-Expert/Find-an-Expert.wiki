@@ -8,7 +8,7 @@
     * [Use cases](Use_Cases) <br/>
     * [Technical Documentation](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Technical-Documentation) <br/>
     * [UI Navigation](UI_Navigation) <br/>
-    * [Sprint 1 feedback from 402 student](Sprint_1_feedback) </br>
+    * [Sprint 1 feedback from 402 student](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Sprint-1-feedback) </br>
 * [Sprint 2](sprint_2) <br/>
     * [Keyword Generation](Keyword-Generation-Sprint-2) <br/>
     * [Scraper](Scraper)<br/>
