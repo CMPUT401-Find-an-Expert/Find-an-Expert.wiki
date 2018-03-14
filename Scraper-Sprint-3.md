@@ -9,3 +9,8 @@ for sprint 3 we have done:
 * Updated UML
 * added workflow code
 * dynamically deletes other entries so we don't have multiple
+
+### Things we should be doing for sprint 4:
+* who has 404 pages?
+* who has no text?
+* actually validate the URL
