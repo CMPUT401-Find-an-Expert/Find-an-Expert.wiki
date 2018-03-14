@@ -9,5 +9,8 @@
 * [February 23](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/February_23_Meeting_9) (reading week meeting with team)
 * [February 25](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/February_25_Meeting_10) (massive work session for sprint 2)
 * [February 28](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/February_28_Meeting_11) (Demos and clients thoughts)
+* [March 9](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/March_9_Meeting_12) (dividing work)
+* [March 12](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/March_12_Meeting_13) (small work session)
+* [March 14](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/March_14_Meeting_14) (Work session)
 
 
