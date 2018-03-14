@@ -10,7 +10,7 @@
     * [UI Navigation](UI_Navigation) <br/>
     * [Sprint 1 feedback from 402 student](Sprint_1_feedback) </br>
 * [Sprint 2](sprint_2) <br/>
-    * [Keyword Generation](Keyword_Generation) <br/>
+    * [Keyword Generation](Keyword-Generation-Sprint-2) <br/>
     * [Scraper](Scraper)<br/>
     * [Code Coverage](Code_Coverage) <br/>
     * [Results](Sprint_2_Results) <br/>
