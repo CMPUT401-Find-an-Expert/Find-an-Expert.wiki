@@ -9,7 +9,7 @@
     * [Technical Documentation](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Technical-Documentation) <br/>
     * [UI Navigation](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/UI-Navigation) <br/>
     * [Sprint 1 feedback from 402 student](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Sprint-1-feedback) </br>
-* [Sprint 2](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Sprint-1) <br/>
+* [Sprint 2](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Sprint-2) <br/>
     * [Keyword Generation](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Keyword-Generation-Sprint-2) <br/>
     * [Scraper](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Scraper)<br/>
     * [Code Coverage](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Code-Coverage) <br/>
