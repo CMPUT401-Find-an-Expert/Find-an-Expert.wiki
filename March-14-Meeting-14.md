@@ -12,3 +12,6 @@ Keygen is getting some great tests and work from the guys.
 
 PR for celery is merged in. 
 
+Mike is working on test for tasks, garry is working on elastic search tests. 
+
+Lane did some keygen edge case tests. Maggie did edge case scraper tests.
