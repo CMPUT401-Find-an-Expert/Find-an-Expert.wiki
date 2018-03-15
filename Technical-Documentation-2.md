@@ -38,3 +38,12 @@ The Data Ingester is a simple JSON to Python Object converter. It will be used t
 <img src="https://raw.githubusercontent.com/CMPUT401-Find-an-Expert/Find-an-Expert/master/images/uml/rev2/Data_Ingester_UML.png"
 width="90%" alt="Data Ingester Class Diagram"/>
 </p>
+
+### [Data Pipeline Class Diagram](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/images/uml/rev2/Data_Pipeline_UML.png)
+The Data Pipeline is a module responsible for managing task execution. There are 2 major components, Workflow and Task. A Workflow is defined as a series of tasks, and manages running each task and passing the resulting data into the next. A Task is a single unit of work, such as scraping a page, or saving an object to the database. The workflow can be given an initialization piece of data that will be passed into the first Task.
+
+Currently, we are able to submit workflows to Celery to be run asynchronously. This allows us to start long-running tasks without waiting for their completion.
+<p align="center">
+<img src="https://raw.githubusercontent.com/CMPUT401-Find-an-Expert/Find-an-Expert/master/images/uml/rev2/Data_Pipeline_UML.png"
+width="60%" alt="Data Ingester Class Diagram"/>
+</p>
