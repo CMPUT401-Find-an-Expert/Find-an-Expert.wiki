@@ -18,7 +18,6 @@
 * [Sprint 3](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Sprint-3) <br/>
     * [Key Generation](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Key-Generation-Sprint-3)
     * [Scraper](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Scraper-Sprint-3)
-    * [Workflow](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Workflow-Sprint-3)
     * [Code Coverage](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Code-Coverage-Sprint-3) <br/>
     * [Results](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Sprint-3-Results)
     * [Sprint 3 feedback from 402 student](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Sprint-3-feedback)
