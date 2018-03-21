@@ -12,6 +12,7 @@ Any work we do is updated in the issues
 ### Mandy:
 - scrappy
 - fix document model (Mandy and maggie might have to talk for this)
+- code coverage on wiki
 
 ### Maggie:
 - validate
