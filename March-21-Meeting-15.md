@@ -1,0 +1,30 @@
+After sprint 3, All members present
+
+Any work we do is updated in the issues
+
+# by Sat/Sun
+### Garry
+- nserc grants
+- API's for doc and key words
+- completing search
+- names (maybe)
+
+### Mandy:
+- scrappy
+- fix document model (Mandy and maggie might have to talk for this)
+
+### Maggie:
+- validate
+- 404 pages and empty text
+
+### Lane: 
+- improve TD-IDF
+- new approach: dictionary
+
+### Mike:
+- improve rake
+- filter step (maybe?)
+
+### Dennis:
+- improve text rank
+- work on ui (maybe?)
