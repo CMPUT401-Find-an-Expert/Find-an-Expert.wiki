@@ -2,6 +2,8 @@ After sprint 3, All members present
 
 Any work we do is updated in the issues
 
+http://162.246.156.167/kibana to see all the awesomeness
+
 # by Sat/Sun
 ### Garry
 - nserc grants
