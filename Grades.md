@@ -1,3 +1,33 @@
+# Sprint 3
+ 
+Requirements Specification 5
+
+UI Navigation 5
+
+Detailed Design 10
+
+Codebase 35
+
+Tests 20
+
+Meetings and Demos 7
+
+Wildcard 15
+
+**TOTAL 97**
+ 
+* The requirements and UI mockups remained stable, since there were no substantial errors or inconsistencies found in the previous sprint.
+* The code is organized and commented properly.
+* The team uses CircleCI for continuous integration.
+* The system is producing keywords with good quality, but still there are aspects where they think it can be improved.
+* The system is exposed as a Web API.
+* The tests have a good coverage, and include edge cases, such as handling invalid URLs in the crawler.
+  * The coverage report was not included in the deliverables.
+* The team keeps a good documentation for meetings.
+* The issues have been assigned and closed properly.
+* There were problems during the demo, because it was done from a machine that did not have the keys to access the public server.
+  * The demo was rescheduled and then they showed the application running properly.
+
 # Sprint 2
 
 Requirements Specification 5
