@@ -27,4 +27,4 @@ Any work we do is updated in the issues
 
 ### Dennis:
 - improve text rank
-- work on ui (maybe?)
+- work on ui (maybe?) (low priority)
