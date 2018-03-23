@@ -13,5 +13,6 @@
 * [March 12](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/March-12-Meeting-13) (small work session)
 * [March 14](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/March-14-Meeting-14) (Work session)
 * [March 21](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/March-21-Meeting-15) (Team meeting after sprint 3)
+* [March 23](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/March-23-Meeting-16) (Meeting with Diego)
 
 
