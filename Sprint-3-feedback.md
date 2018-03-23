@@ -1,1 +1,1 @@
-See 402 Students feedback here: https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/documents/Sprint3_Reveiw.pdf
+See 402 Students feedback here: https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/documents/Sprint3_Review.pdf
