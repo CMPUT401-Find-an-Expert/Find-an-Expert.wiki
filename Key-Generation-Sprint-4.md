@@ -14,6 +14,7 @@ A really popular text summarization algorithm. Basic idea is that if a sentence 
 1. Divide the text into sentences. 
 2. Construct a graph with sentences as nodes. Edges between two sentences (nodes) are weighted by the similarity of these two sentences. Usually, similarity measure like TF-IDF cosine product will do. Roughly speaking, this measure counts a number of common words between two sentences adjusted for the fact that some words like 'the', 'is' occur very frequently.
 3. Run a graph centrality algorithm on this graph. In the original paper, they use PageRank, same algorithm Google uses to rank web pages. 
+
 Finally, take top 5 (or n) sentences according to this rank, order them chronologically and present them.
 ### TF-IDF
 ### Lexicon:
