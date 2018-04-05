@@ -20,7 +20,10 @@
     * [Scraper](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Scraper-Sprint-3)
     * [Code Coverage](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Code-Coverage-Sprint-3) <br/>
     * [Updated Technical Docs](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Technical-Documentation-2)
-    * [Results](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Sprint-3-Results)
     * [Sprint 3 feedback from 402 student](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Sprint-3-feedback)
 * [Sprint 4](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Sprint-4) <br/>
+    * [Key Generation](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Key-Generation-Sprint-4)
+    * [Scraper](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Scraper-Sprint-4)
+    * [Code Coverage](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Code-Coverage-Sprint-4) <br/>
+    * [Updated Technical Docs](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Technical-Documentation-3)
 * [Grades](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Grades) <br/>
