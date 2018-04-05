@@ -15,4 +15,4 @@ Work In Progress
 Work In Progress: https://docs.google.com/document/d/101Vr7ETuHEmBg4i8hjRPRZ4RUnowCZ0mu0lngeucRho/edit?usp=sharing 
 
 # User manual:
-Work in progress
+Work in progress: https://docs.google.com/document/d/1mPF2I-1fLT99R512GK69u_vyWF-_qWTYYiceyGr-dFo/edit?usp=sharing
