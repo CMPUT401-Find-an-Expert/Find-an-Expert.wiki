@@ -8,9 +8,6 @@ Work In Progress: https://docs.google.com/document/d/1sbKRdtXP-avJXL746u6QjI1DEb
 # Deployment, development work and API documentation: 
 Work In Progress
 
-# Internal code documentation (Sphinx):
-Work In Progress
-
 # Acceptance tests: 
 Work In Progress: https://docs.google.com/document/d/101Vr7ETuHEmBg4i8hjRPRZ4RUnowCZ0mu0lngeucRho/edit?usp=sharing 
 
