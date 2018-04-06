@@ -9,6 +9,11 @@ This is how all the approaches are stored in the index
 
 # Approach Descriptions:
 ### RAKE
+1.Candidate keywords are extracted from the text by finding string that does not contain stop words or phrase delimiters.
+2.A co-occurrence graph is built to identify the frequency that words are associated together in the phrases.
+3.Score is calculated for each phrase, which is the sum of the individual word's score. individual word score is calculated as degree(number of time it appears + the number of time it appear with other words.) divided by the frequency(number of time it appears).
+4. adjoining keywords are included if they appear more than twice and it has high enough score. adjoining keywords is two keyword phrases with a stop word between them.
+
 ### Text Rank
 A really popular text summarization algorithm. Basic idea is that if a sentence is similar to most other sentences in the text, it is important and summarized. Also can be used to generate keywords.
 1. Divide the text into sentences. 
