@@ -1,8 +1,8 @@
-Done this sprint
-- validate URLS
-- scrape paper abstracts from research id scraped titles
-- 404 pages are from either not having a page or having a different style of URL
+# Done this sprint
+* validate URLS
+* scrape paper abstracts from research id scraped titles
+* 404 pages fixed by changing to a different style of URL (only some were able to be fixed)
 
-Not done
-- OrcID scraping 
--- it is dynamic, we can't scrape it easily and did not get it done
+# Not done
+* OrcID scraping 
+    * The orc ID pages are dynamic so we needed scrappy or selenium to scrape it which we didn't have time to do
