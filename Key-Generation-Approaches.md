@@ -24,10 +24,12 @@ A really popular text summarization algorithm. Basic idea is that if a sentence 
 
 Finally, take top 5 (or n) sentences according to this rank, order them chronologically and present them.
 ### TF-IDF
+```
 TF-IDF = tf * log(N/df)
 tf = term frequency (within the document)
 N = number of documents in the entire corpus
 df = document frequency (number of documents the term is found in)
+```
 
 If a word has a high frequency within a document it is probably important, however, if it is also found in many other documents, it is not very unique/useful.
 - Does not work very well on titles: too short, words only happen once
