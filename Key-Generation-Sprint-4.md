@@ -14,6 +14,8 @@ This is how all the approaches are stored in the index
 3. Score is calculated for each phrase, which is the sum of the individual word's score. individual word score is calculated as degree(number of time it appears + the number of time it appear with other words.) divided by the frequency(number of time it appears).
 4. adjoining keywords are included if they appear more than twice and it has high enough score. adjoining keywords is two keyword phrases with a stop word between them.
 
+More information about RAKE:
+https://www.researchgate.net/publication/227988510_Automatic_Keyword_Extraction_from_Individual_Documents
 ### Text Rank
 A really popular text summarization algorithm. Basic idea is that if a sentence is similar to most other sentences in the text, it is important and summarized. Also can be used to generate keywords.
 1. Divide the text into sentences. 
