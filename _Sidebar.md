@@ -28,4 +28,5 @@
     * [Scraper](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Scraper-Sprint-4)
     * [Code Coverage](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Code-Coverage-Sprint-4) <br/>
     * [Documentation for client](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Client-Documentation)
+    * [API Docs](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/API-Documentation)
 * [Grades](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Grades) <br/>
