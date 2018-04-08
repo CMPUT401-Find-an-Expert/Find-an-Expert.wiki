@@ -32,8 +32,7 @@ df = document frequency (number of documents the term is found in)
 ```
 
 If a word has a high frequency within a document it is probably important, however, if it is also found in many other documents, it is not very unique/useful.
-- Does not work very well on titles: too short, words only happen once
-- Hard to define a threshold for scores that define an important word: should probably be dynamic... but based on what?
+- Hard to define a threshold for scores that define an important word: should probably be dynamic but taking the top-n results can give bad keywords/phrases as not every document will have useful keywords so there should be a minimum threshold that defines a "good keyword"
 - Non-sensical phrases (out of context) are unique and thus get scored high
 - Many other phrase-related problems
 
