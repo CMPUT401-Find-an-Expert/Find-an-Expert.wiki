@@ -19,10 +19,8 @@
 - Example: https://scholar.google.ca/citations?user=KffJRdgAAAAJ&hl=en&oi=sra
 
 # nserc:
-- 
-
-# User_keywords
-- 
+- We took a csv file and converted it to json to injest it into the database. We got the csv from...
 
 # OrcID
-- unable to complete
+- unable to complete.
+- Example: http://orcid.org/0000-0002-8461-4864
