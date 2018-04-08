@@ -19,7 +19,7 @@
 - Example: https://scholar.google.ca/citations?user=KffJRdgAAAAJ&hl=en&oi=sra
 
 # nserc:
-- We took a csv file and converted it to json to injest it into the database. We got the csv from...
+- NSERC Grants were originally taken from the Government of Canada database in CSV format. We then used a script to filter the CSV to only University of Alberta professors, and change the format from CSV to JSON. That JSON can then be submitted in via the /grants endpoint. The script can be found under web/bin/process_nserc.py.
 
 # OrcID
 - unable to complete.
