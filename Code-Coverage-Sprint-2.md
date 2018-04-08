@@ -9,7 +9,7 @@ and then running: <br/>
 If you would like to run the tests that modify your local elastic search run this prior to test:
 `export PYTEST_ENV=build`
 
-We omit any files that our external to us, like the RAKE code. 
+We omit any files that are external to us, like the RAKE code. 
 
 It generates an html file like this one: (Generated February 26th 3pm)
 
