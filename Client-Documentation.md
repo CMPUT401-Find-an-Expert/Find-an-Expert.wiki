@@ -9,10 +9,10 @@ https://docs.google.com/document/d/101Vr7ETuHEmBg4i8hjRPRZ4RUnowCZ0mu0lngeucRho/
 https://docs.google.com/document/d/1sbKRdtXP-avJXL746u6QjI1DEbQ2ahpt4Fh-yOkyi9c/edit?usp=sharing
 
 # API documentation:
-[API Docs](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/API-Documentation)
+[https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/API-Documentation](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/API-Documentation)
 
-# UI documentation
-[UI](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/UI) 
+# UI documentation:
+[https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/UI](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/UI) 
 
 # Presentation slides: 
 https://docs.google.com/presentation/d/1wMtqN1AQ17DgfhvaGAKtAnb4wPpCmFLD0XJvVTU0CCk/edit?usp=sharing
