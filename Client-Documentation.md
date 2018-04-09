@@ -4,7 +4,7 @@ https://docs.google.com/document/d/1mPF2I-1fLT99R512GK69u_vyWF-_qWTYYiceyGr-dFo/
 
 # Acceptance tests: 
 https://docs.google.com/document/d/101Vr7ETuHEmBg4i8hjRPRZ4RUnowCZ0mu0lngeucRho/edit?usp=sharing <br/>
-sreencast: https://youtu.be/_ZjmbhefIWY
+sreencast: https://youtu.be/rFjSKwATm9M
 
 # Test documentation: 
 https://docs.google.com/document/d/1sbKRdtXP-avJXL746u6QjI1DEbQ2ahpt4Fh-yOkyi9c/edit?usp=sharing
