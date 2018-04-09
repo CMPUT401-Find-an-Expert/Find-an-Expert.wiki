@@ -2,8 +2,6 @@
 * [Glossary](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Glossary) <br/>
 * [Meeting Minutes](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Meeting-Minutes) <br/>
 * [Planning](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Planning) <br/>
-* [Key Generation Approaches](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Key-Generation-Approaches) <br/>
-* [Scraper Sources](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Scraper-Sources) <br/>
 * [Sprint 1](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Sprint-1) <br/>
     * [Project Overview](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Project-Overview) <br/>
     * [User stories](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/User-Stories) <br/>
