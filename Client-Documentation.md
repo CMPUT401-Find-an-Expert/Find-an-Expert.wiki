@@ -3,7 +3,7 @@ Here are the deliverables needed for the client:
 https://docs.google.com/document/d/1mPF2I-1fLT99R512GK69u_vyWF-_qWTYYiceyGr-dFo/edit?usp=sharing
 
 # Acceptance tests: 
-https://docs.google.com/document/d/101Vr7ETuHEmBg4i8hjRPRZ4RUnowCZ0mu0lngeucRho/edit?usp=sharing 
+https://docs.google.com/document/d/101Vr7ETuHEmBg4i8hjRPRZ4RUnowCZ0mu0lngeucRho/edit?usp=sharing <br/>
 sreencast: https://youtu.be/_ZjmbhefIWY
 
 # Test documentation: 
