@@ -6,7 +6,13 @@ https://docs.google.com/document/d/1mPF2I-1fLT99R512GK69u_vyWF-_qWTYYiceyGr-dFo/
 https://docs.google.com/document/d/101Vr7ETuHEmBg4i8hjRPRZ4RUnowCZ0mu0lngeucRho/edit?usp=sharing 
 
 # Test documentation: 
-https://docs.google.com/document/d/1sbKRdtXP-avJXL746u6QjI1DEbQ2ahpt4Fh-yOkyi9c/edit?usp=sharing 
+https://docs.google.com/document/d/1sbKRdtXP-avJXL746u6QjI1DEbQ2ahpt4Fh-yOkyi9c/edit?usp=sharing
+
+# API documentation:
+[API Docs](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/API-Documentation)
+
+# UI documentation
+[UI](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/UI) 
 
 # Presentation slides: 
 https://docs.google.com/presentation/d/1wMtqN1AQ17DgfhvaGAKtAnb4wPpCmFLD0XJvVTU0CCk/edit?usp=sharing
