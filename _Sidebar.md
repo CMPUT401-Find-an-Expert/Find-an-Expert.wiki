@@ -28,4 +28,5 @@
     * [Documentation for client](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Client-Documentation)
     * [API Docs](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/API-Documentation)
     * [UI](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/UI)
+    * [IP Agreement](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/blob/master/documents/IP-Find-an-Expert.pdf)
 * [Grades](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Grades) <br/>
