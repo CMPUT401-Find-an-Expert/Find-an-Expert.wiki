@@ -1,3 +1,33 @@
+# Sprint 4
+ 
+Requirements Specification 5
+
+Mockups & Storyboard 5
+
+Documentation & Deployment 10
+
+Codebase 30
+
+Tests 20
+
+Meetings and Demos 10
+
+Wildcard 15
+
+**TOTAL 95**
+ 
+ 
+* Requirements specification and storyboard remained stable, compared to the previous sprint.
+* The documentation is clear and complete.
+* The code is organized in blueprints, and properly grouped in folders.
+* The code is well documented
+* ORCID scraping was not implemented due to lack of time.
+* Test coverage is 73% which has been decreasing consistently, but it is still at a good level.
+* The team created a simple user interface to showcase their work with their extracted keywords.
+* The threshold to extract keywords with TF-IDF could be improved, whether by finding it systematically or by some normalization. 
+* In-code documentation does not follow standards to auto-generate project documentation.
+
+
 # Sprint 3
  
 Requirements Specification 5
